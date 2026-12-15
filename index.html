@@ -69,6 +69,7 @@ a{color:inherit}
 .mi:hover{color:var(--gold)}
 .mz{display:block;width:100%;padding:7px 0;background:none;border:0;cursor:pointer;color:var(--text);text-align:left;font-family:'Libre Baskerville',Georgia,'Times New Roman',serif;font-size:15px;letter-spacing:.02em;line-height:1.5;min-height:44px}
 .mz:hover{color:var(--gold)}
+.mh2{font-family:'Libre Baskerville',Georgia,'Times New Roman',serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.08em!important;font-size:clamp(22px,3vw,30px)!important}
 .topnav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;justify-content:center}
 .topnav::-webkit-scrollbar{display:none}
 .navbtn{width:auto;flex:none;white-space:nowrap;padding:0 12px;min-height:44px;font-size:12px;letter-spacing:.08em;display:inline-flex;align-items:center}
@@ -123,7 +124,15 @@ a{color:inherit}
 .mpstats{display:grid;grid-template-columns:repeat(4,1fr);padding:26px 0;border-bottom:1px solid var(--line)}
 .mpstats>div{display:flex;flex-direction:column;align-items:center;gap:8px;border-right:1px solid var(--line);padding:4px 6px;text-align:center}
 .mpstats>div:last-child{border-right:0}
-.mpstats span{font-size:13px;color:var(--muted)}.mpstats b{font-size:17px}
+.mpstats span{font-size:13px;color:var(--muted)}
+.gdb{background:none;border:0;padding:0;font:inherit;color:var(--text);cursor:pointer;display:inline-flex;align-items:center;gap:6px}.gdb small{font-size:10px;color:var(--muted)}
+.gdp{padding:18px 0;border-bottom:1px solid var(--line)}.gdt{margin:0 0 12px;font-size:13px;color:var(--muted)}
+.gdl{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}.gdi{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:56px;padding:8px 6px}
+.gdi:nth-child(1) .gde{font-size:20px}.gdi:nth-child(2) .gde{font-size:23px}.gdi:nth-child(3) .gde{font-size:26px}.gdi:nth-child(4) .gde{font-size:29px}.gdi:nth-child(5) .gde{font-size:32px}.gdi:nth-child(6) .gde{font-size:35px}
+.gc-red{filter:hue-rotate(-50deg) saturate(2.2)}.gc-green{filter:hue-rotate(70deg) saturate(1.6)}.gc-blue{filter:hue-rotate(165deg) saturate(1.8)}.gc-purple{filter:hue-rotate(225deg) saturate(1.6)}.gc-black{filter:grayscale(1) brightness(.28)}
+.gdn{font-size:12px}.gdc{font-size:11px;color:#fff;background:var(--text);padding:1px 8px;border-radius:10px}
+.cpt{display:flex;gap:6px;margin:14px 0}.cpt>.cpl{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px;background:#5a2020;color:#fbf3e4;border-radius:8px 4px 4px 8px}.cpt .cpl b{font-size:clamp(24px,5vw,34px);font-weight:400;white-space:nowrap}.cpt .cpl small{display:block;margin-top:4px;font-size:12px;color:#d9bfb0}
+.cpt>.cpd{flex:none;width:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:#5a2020;color:#fbf3e4;border:0;border-radius:4px 8px 8px 4px;cursor:pointer;font:inherit;font-size:12px}.cpt>.cpd.on{background:#3f5b45;cursor:default}.mpstats b{font-size:17px}
 .mpflow{display:grid;grid-template-columns:repeat(4,1fr);padding:30px 0 22px;text-align:center}
 .mpflow>div{display:flex;flex-direction:column;gap:10px;position:relative}
 .mpflow>div:not(:last-child):after{content:'›';position:absolute;right:-6px;top:2px;font-size:26px;color:var(--line)}
@@ -204,6 +213,18 @@ a{color:inherit}
 </section>
 
 <!-- 프로모 타일 -->
+<section id="home-promo" style="padding:72px 0 72px">
+<style>.promo-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:stretch}.promo-side{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}@media(min-width:960px){.promo-grid{grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr)}.promo-side{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="wrap promo-grid">
+<div style="width:100%;align-self:start"><video controls muted playsinline preload="metadata" poster="images/biyulfit_promo_poster.jpg" style="width:100%;aspect-ratio:16/9;background:#000;display:block"><source src="images/biyulfit_promo.mp4" type="video/mp4">{{L.vidFail}}</video></div>
+<div class="promo-side">
+<div class="card" style="display:flex;flex-direction:column;gap:12px;justify-content:space-between"><div><span class="eyebrow">YouTube</span><p style="margin:8px 0 4px;font-weight:700;font-size:17px">@Biyulfit</p><p class="sub" style="font-size:13px;margin:0">{{L.ytText}}</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><a class="btn" href="https://youtube.com/@Biyulfit" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true" style="flex:none"><rect width="22" height="16" rx="4" fill="#ff0000"/><path d="M9 4.6v6.8L15 8z" fill="#fff"/></svg>{{L.ytBtn}}</a>
+<div style="display:flex;gap:6px;flex-wrap:wrap"><a class="btn2" href="https://youtube.com/shorts/mwv5hNgSysc" target="_blank" rel="noopener" style="text-decoration:none;min-height:38px;font-size:12px;padding:0 12px">{{L.shortsW}} 1</a><a class="btn2" href="https://youtube.com/shorts/Bzu0tuZ_hLQ" target="_blank" rel="noopener" style="text-decoration:none;min-height:38px;font-size:12px;padding:0 12px">{{L.shortsW}} 2</a><a class="btn2" href="https://youtube.com/shorts/0pRUrLjFAyo" target="_blank" rel="noopener" style="text-decoration:none;min-height:38px;font-size:12px;padding:0 12px">{{L.shortsW}} 3</a></div></div></div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px"><span class="eyebrow">QR</span><div style="display:flex;gap:16px;flex-wrap:wrap"><div style="flex:1 1 130px;min-width:0;text-align:center"><img src="images/biyulfit_qr.png" alt="비율핏 쇼핑몰 QR 코드" width="132" height="132" style="width:100%;max-width:132px;height:auto;background:#fff"><p style="margin:8px 0 2px;font-weight:700;font-size:14px">{{L.qrShop}}</p></div><div style="flex:1 1 130px;min-width:0;text-align:center"><img src="images/biyulfit_game_qr.png" alt="비율핏 게임 바로가기 QR 코드" width="132" height="132" style="width:100%;max-width:132px;height:auto;background:#fff"><p style="margin:8px 0 2px;font-weight:700;font-size:14px">🪙🎟️ {{L.qrGame}}</p></div></div></div>
+</div>
+</div>
+</section>
 <section style="padding:0">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))">
 <button class="promo" onClick="{{goShop}}" style="background:#f3ece0"><span class="eyebrow">New Item</span><span><span style="display:block;font-size:clamp(28px,4vw,44px);letter-spacing:.04em;font-family:Georgia,'Times New Roman',serif">NEW ITEM SALE</span><span style="display:block;margin-top:10px;font-size:15px;color:var(--muted);word-break:keep-all">{{L.promoNewSub}}</span></span><span style="font-size:13px;letter-spacing:.16em;text-decoration:underline;text-underline-offset:6px">SHOP NOW →</span></button>
@@ -271,25 +292,7 @@ a{color:inherit}
 </div>
 </section>
 
-<!-- 룩북: Core Essentials -->
-<section style="padding:0 0 88px">
-<div class="wrap" style="max-width:1480px;display:flex;flex-direction:column;gap:32px">
-<div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:20px">
-<div style="display:flex;flex-direction:column;gap:12px"><span class="eyebrow">Lookbook</span><h2 class="h2">Core Essentials</h2></div>
-<p class="sub" style="max-width:460px;font-size:14px">{{L.lbSub}}</p>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px">
-<sc-for list="{{looks}}" as="l" hint-placeholder-count="3">
-<button class="lnk pcard" onClick="{{l.open}}" aria-label="{{l.label}}" style="position:relative;overflow:hidden;background:var(--sand)">
-<span class="pimg" style="display:block"><img src="{{l.img}}" alt="" style="width:100%;aspect-ratio:3/4.4;object-fit:cover;object-position:center 30%;display:block"></span>
-<span style="position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(to top,#00000066,#00000000)"></span>
-<span style="position:absolute;left:0;right:0;bottom:22px;text-align:center;color:#fff;font-size:15px;letter-spacing:.04em;text-decoration:underline;text-underline-offset:5px">{{l.label}} ›</span>
-</button>
-</sc-for>
-</div>
-<span style="font-size:12px;color:var(--muted)">{{L.aiNote}}</span>
-</div>
-</section>
+
 
 <!-- 에디토리얼: 사이즈 -->
 <section style="padding:0 0 88px">
@@ -359,7 +362,7 @@ a{color:inherit}
 <sc-if value="{{isShop}}" hint-placeholder-val="{{false}}">
 <section style="padding:56px 0 96px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:28px">
-<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><span class="eyebrow">{{shopEye}}</span><h2 class="h2">{{shopHead}}</h2></div>
+<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><h2 class="h2 mh2">{{shopEye}}</h2></div>
 <div class="card" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--sand);border-color:var(--sand)">
 <div><strong style="font-weight:700">{{L.sizeQ}}</strong><div class="sub" style="font-size:14px;color:var(--text)">{{prefLine}}</div></div>
 <button class="btn" onClick="{{goSize}}" style="min-height:46px">{{L.getSize}}</button>
@@ -392,7 +395,7 @@ a{color:inherit}
 <sc-if value="{{isWish}}" hint-placeholder-val="{{false}}">
 <section style="padding:56px 0 96px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:28px">
-<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><span class="eyebrow">Wishlist</span><h2 class="h2">{{L.wishTitle}}</h2></div>
+<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><h2 class="h2 mh2">Wishlist</h2></div>
 <sc-if value="{{noWish}}" hint-placeholder-val="{{false}}"><div class="ph">{{L.wishEmpty}}</div><div><button class="btn" onClick="{{goShop}}">{{L.goShopBtn}}</button></div></sc-if>
 <div class="wgrid">
 <sc-for list="{{wishProducts}}" as="p" hint-placeholder-count="1">
@@ -644,8 +647,7 @@ a{color:inherit}
 <section style="padding:56px 0 96px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
 <div style="display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line);padding-bottom:24px">
-<span class="eyebrow">Fit Guide</span>
-<h2 class="h2">{{L.szH2}}</h2>
+<h2 class="h2 mh2">Size Guide</h2>
 <p class="sub">{{L.szSub}}</p>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:24px;align-items:start">
@@ -695,30 +697,6 @@ a{color:inherit}
 <div class="card" style="display:flex;flex-direction:column;gap:12px">
 <sc-for list="{{compareItems}}" as="c" hint-placeholder-count="3"><div style="display:flex;gap:16px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)"><span style="color:var(--gold);letter-spacing:.16em;min-width:32px">{{c.n}}</span><span style="font-size:16px;word-break:keep-all">{{c.t}}</span></div></sc-for>
 </div>
-</div>
-</section>
-<section style="padding:0 0 96px">
-<div class="wrap" style="display:flex;flex-direction:column;gap:24px">
-<span class="eyebrow">How it works</span><h2 class="h2">릴스에서 주문까지, 네 걸음</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px">
-<div class="card"><span style="color:var(--gold);letter-spacing:.16em">01</span><h3 style="margin:10px 0 6px;font-size:17px;font-weight:700">인스타 릴스 보기</h3><p class="sub" style="font-size:14px">30초 영상에서 비율 차이를 확인해요.</p></div>
-<div class="card"><span style="color:var(--gold);letter-spacing:.16em">02</span><h3 style="margin:10px 0 6px;font-size:17px;font-weight:700">프로필 링크 클릭</h3><p class="sub" style="font-size:14px">프로필의 링크로 쇼핑몰에 들어와요.</p></div>
-<div class="card"><span style="color:var(--gold);letter-spacing:.16em">03</span><h3 style="margin:10px 0 6px;font-size:17px;font-weight:700">내 사이즈 추천</h3><p class="sub" style="font-size:14px">치수를 넣으면 사이즈와 기장을 알려줘요.</p></div>
-<div class="card"><span style="color:var(--gold);letter-spacing:.16em">04</span><h3 style="margin:10px 0 6px;font-size:17px;font-weight:700">계좌이체로 주문</h3><p class="sub" style="font-size:14px">장바구니에서 주문서를 쓰고 송금해요.</p></div>
-</div>
-<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" onClick="{{goSize}}">{{L.getSize}}</button><button class="btn2" onClick="{{toggleModel}}">{{modelBtn}}</button></div>
-<sc-if value="{{modelOpen}}" hint-placeholder-val="{{false}}">
-<div class="card" style="display:flex;flex-direction:column;gap:14px">
-<span class="eyebrow">운영 모델 (과제 설명용)</span>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px">
-<div class="ph"><strong style="color:var(--text)">주 수익</strong><br>바지 직접 판매. 가격대 3만~5만원대.</div>
-<div class="ph"><strong style="color:var(--text)">객단가 높이기</strong><br>12월 한정 무료배송, 첫 구매 쿠폰.</div>
-<div class="ph"><strong style="color:var(--text)">재구매</strong><br>사이즈 프로필을 저장해 다음 구매 때 바로 추천.</div>
-<div class="ph"><strong style="color:var(--text)">마케팅</strong><br>인스타 릴스 중심 유입, 후기 작성 시 적립금을 드려요.</div>
-<div class="ph"><strong style="color:var(--text)">비용</strong><br>원가·배송비·수수료를 모두 반영해 마진을 계산해요.</div>
-</div>
-</div>
-</sc-if>
 </div>
 </section>
 </sc-if>
@@ -822,7 +800,7 @@ a{color:inherit}
 </div>
 </sc-if>
 <sc-if value="{{isLoggedOut}}" hint-placeholder-val="{{true}}">
-<div style="display:flex;flex-direction:column;gap:8px"><span class="eyebrow">Account</span><h2 class="h2">{{L.authT}}</h2></div>
+<div style="display:flex;flex-direction:column;gap:8px"><h2 class="h2 mh2">Account</h2></div>
 <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)">
 <button class="{{tabLoginCls}}" onClick="{{tabLogin}}">{{L.loginT}}</button>
 <button class="{{tabSignupCls}}" onClick="{{tabSignup}}">{{L.signupT}}</button>
@@ -856,7 +834,8 @@ a{color:inherit}
 
 <sc-if value="{{tHome}}" hint-placeholder-val="{{true}}"><div>
 <h2 class="mph">마이 페이지</h2>
-<div class="mpstats"><div><span>회원등급</span><b>MEMBER</b></div><div><span>총적립금</span><b>{{myPtsT}}</b></div><div><span>쿠폰</span><b>{{myCpnN}}</b></div><div><span>총주문</span><b>{{myOrdSum}}</b></div></div>
+<div class="mpstats"><div><span>회원등급</span><button class="gdb" onClick="{{toggleGrade}}" aria-expanded="{{gradeOpen}}"><b>🐥 Yellow</b> <small>{{gradeArrow}}</small></button></div><div><span>총적립금</span><b>{{myPtsT}}</b></div><div><span>쿠폰</span><b>{{myCpnN}}</b></div><div><span>총주문</span><b>{{myOrdSum}}</b></div></div>
+<sc-if value="{{gradeOpen}}" hint-placeholder-val="{{false}}"><div class="gdp"><p class="gdt">회원등급 · Yellow에서 시작해요</p><div class="gdl"><sc-for list="{{gradeRows}}" as="g" hint-placeholder-count="6"><div class="gdi"><span class="{{g.cls}}">{{g.e}}</span><span class="gdn">{{g.n}}</span><sc-if value="{{g.cur}}" hint-placeholder-val="{{false}}"><span class="gdc">현재</span></sc-if></div></sc-for></div></div></sc-if>
 <div class="row" style="margin-top:44px;align-items:flex-end"><span class="mpt" style="margin:0">나의 주문처리 현황 <span style="font-size:12px;color:var(--muted)">(최근 3개월 기준)</span></span><button class="btn2" style="min-height:40px;font-size:13px;padding:0 14px" onClick="{{tOrders}}">취소/교환/반품 내역조회</button></div>
 <div class="mpflow" style="border-top:1px solid var(--line);margin-top:14px"><sc-for list="{{mpFlow}}" as="st" hint-placeholder-count="4"><div><b>{{st.n}}</b><span>{{st.t}}</span></div></sc-for></div>
 <div class="mpsub"><div>취소 0</div><div>교환 0</div><div>반품 0</div></div>
@@ -889,7 +868,7 @@ a{color:inherit}
 
 <sc-if value="{{tCpn}}" hint-placeholder-val="{{false}}"><div>
 <h2 class="mph">쿠폰 내역</h2>
-<div class="row" style="padding:18px 0;border-bottom:1px solid var(--line)"><span>첫 구매 3,000원 쿠폰<br><span style="font-size:12px;color:var(--muted)">장바구니에서 자동 적용</span></span><button class="btn2" style="min-height:40px;font-size:13px;padding:0 14px" onClick="{{getCoupon}}">{{couponBtn}}</button></div>
+<div class="cpt"><div class="cpl"><span><strong style="font-weight:700;font-size:16px">첫 구매 쿠폰</strong><small>장바구니에서 자동 적용 · 계정당 1회</small></span><b>3,000원</b></div><sc-if value="{{cpnNotDone}}" hint-placeholder-val="{{true}}"><button class="cpd" onClick="{{getCoupon}}" aria-label="쿠폰 다운로드"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></button></sc-if><sc-if value="{{cpnDone}}" hint-placeholder-val="{{false}}"><button class="cpd on" onClick="{{getCoupon}}"><span style="font-size:22px">✓</span>{{cpnStateT}}</button></sc-if></div>
 <sc-for list="{{cpnRows}}" as="c" hint-placeholder-count="1"><div class="row" style="padding:18px 0;border-bottom:1px solid var(--line)"><span>{{c.t}}<br><span style="font-size:12px;color:var(--muted)">{{c.sub}}</span></span><strong style="font-weight:700;color:var(--gold)">{{c.st}}</strong></div></sc-for>
 </div></sc-if>
 
@@ -937,11 +916,31 @@ a{color:inherit}
 </section>
 </sc-if>
 
+<!-- ================= 리뷰 ================= -->
+<sc-if value="{{isRv}}" hint-placeholder-val="{{false}}">
+<section style="padding:56px 0 96px">
+<div class="wrap" style="display:flex;flex-direction:column;gap:26px;max-width:900px">
+<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><h2 class="h2 mh2">Review</h2><p class="sub" style="font-size:14px">비율핏 바지를 입어 본 후기예요. 수업용 데모라 리뷰 내용은 예시입니다. 직접 후기를 남겨볼 수도 있어요.</p></div>
+<div class="pgcards"><sc-for list="{{rvRows}}" as="r" hint-placeholder-count="3"><div class="rvc"><span style="color:var(--gold);letter-spacing:.2em">★★★★★</span><span style="font-weight:700">{{r.title}}</span><span>{{r.body}}</span><span style="font-size:12px;color:var(--muted)">{{r.meta}}</span></div></sc-for></div>
+<div class="pbox"><strong style="font-weight:700">리뷰 작성</strong>
+<div class="prow"><span>상품</span><select class="sel" onInput="{{rvh.prod}}"><sc-for list="{{rvProds}}" as="op" hint-placeholder-count="3"><option value="{{op.v}}" selected="{{op.sel}}">{{op.t}}</option></sc-for></select></div>
+<div class="prow"><span>제목</span><input class="inp" style="height:44px" value="{{rvf.title}}" onInput="{{rvh.title}}"></div>
+<div class="prow" style="align-items:start"><span style="padding-top:10px">내용</span><textarea class="inp" rows="4" value="{{rvf.body}}" onInput="{{rvh.body}}" style="padding:10px 12px"></textarea></div>
+<p class="pnote">- 학습용 데모예요. 실제 이름·연락처는 쓰지 마세요. 작성한 리뷰는 이 기기의 브라우저에만 저장돼요.</p>
+<sc-if value="{{hasRvMsg}}" hint-placeholder-val="{{false}}"><p class="pnote" role="alert">{{rvMsg}}</p></sc-if>
+<div><button class="btn" onClick="{{rvSubmit}}">리뷰 등록</button></div></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" onClick="{{goShop}}">쇼핑하러 가기</button><button class="btn2" onClick="{{goQna}}">Q&amp;A 남기기</button></div>
+</div>
+</section>
+</sc-if>
+
 <!-- ================= 안내 페이지(공지·이벤트·FAQ·이용안내·포메·약관·룩북) ================= -->
 <sc-if value="{{isPg}}" hint-placeholder-val="{{false}}">
 <section style="padding:56px 0 96px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:26px;max-width:900px">
-<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><span class="eyebrow">{{pgEye}}</span><h2 class="h2">{{pgTitle}}</h2><p class="sub" style="font-size:14px">{{pgIntro}}</p></div>
+<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><h2 class="h2 mh2">{{pgEye}}</h2><p class="sub" style="font-size:14px">{{pgIntro}}</p></div>
+<sc-if value="{{pgPomeP}}" hint-placeholder-val="{{false}}"><div style="display:flex;justify-content:center;gap:clamp(4px,2vw,24px);flex-wrap:nowrap;padding:8px 0"><img src="images/pome_A.png" alt="Pomé" style="width:min(30%,220px);height:auto"><img src="images/pome_B.png" alt="Pomé" style="width:min(30%,220px);height:auto"><img src="images/pome_C.png" alt="Pomé" style="width:min(30%,220px);height:auto"></div></sc-if>
+<sc-if value="{{pgEvt}}" hint-placeholder-val="{{false}}"><style>.evb{display:flex;align-items:center;justify-content:center;gap:12px;padding:16px 20px;background:#6f2b2b;color:#fbf3e4;font-size:15px;letter-spacing:.16em;border-top:3px solid #b8924a;border-bottom:3px solid #3f5b45;text-align:center}.snw{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:3}.snw i{position:absolute;top:-24px;font-style:normal;color:#b9cbd9;opacity:.75;animation:snf linear infinite}@keyframes snf{to{transform:translateY(110vh) rotate(260deg)}}@media (prefers-reduced-motion:reduce){.snw i{animation:none;top:20%}}</style><div class="evb">❄️ 12월 한정 이벤트 ❄️</div><div class="snw" aria-hidden="true"><i style="left:6%;font-size:14px;animation-duration:11s">❄</i><i style="left:17%;font-size:20px;animation-duration:14s;animation-delay:-4s">❅</i><i style="left:29%;font-size:12px;animation-duration:10s;animation-delay:-7s">❄</i><i style="left:41%;font-size:18px;animation-duration:13s;animation-delay:-2s">❅</i><i style="left:53%;font-size:13px;animation-duration:12s;animation-delay:-9s">❄</i><i style="left:64%;font-size:22px;animation-duration:15s;animation-delay:-5s">❅</i><i style="left:75%;font-size:12px;animation-duration:10s;animation-delay:-3s">❄</i><i style="left:84%;font-size:17px;animation-duration:13s;animation-delay:-8s">❅</i><i style="left:93%;font-size:14px;animation-duration:12s;animation-delay:-6s">❄</i></div></sc-if>
 <sc-if value="{{pgAcc}}" hint-placeholder-val="{{true}}"><div class="pgacc"><sc-for list="{{pgRows}}" as="r" hint-placeholder-count="3"><div><button class="pgq" onClick="{{r.toggle}}"><span>{{r.h}}</span><small>{{r.sub}}</small></button><sc-if value="{{r.open}}" hint-placeholder-val="{{false}}"><div class="pga">{{r.p}}</div></sc-if></div></sc-for></div></sc-if>
 <sc-if value="{{pgCards}}" hint-placeholder-val="{{false}}"><div class="pgcards"><sc-for list="{{pgRows}}" as="r" hint-placeholder-count="3"><div class="card" style="display:flex;flex-direction:column;gap:10px"><span class="eyebrow">{{r.sub}}</span><strong style="font-weight:700;font-size:17px">{{r.h}}</strong><p class="sub" style="font-size:14px;margin:0">{{r.p}}</p><sc-if value="{{r.hasBtn}}" hint-placeholder-val="{{false}}"><div style="margin-top:6px"><button class="btn2" onClick="{{r.go}}" style="min-height:42px">{{r.btn}}</button></div></sc-if></div></sc-for></div></sc-if>
 <sc-if value="{{pgLook}}" hint-placeholder-val="{{false}}"><div class="pgcards"><sc-for list="{{looks}}" as="l" hint-placeholder-count="3"><button class="lnk" onClick="{{l.open}}" style="display:flex;flex-direction:column;gap:10px;text-align:left"><img src="{{l.img}}" alt="{{l.label}}" style="width:100%;aspect-ratio:3/4;object-fit:cover;display:block"><span style="font-size:14px">{{l.label}}</span></button></sc-for></div></sc-if>
@@ -967,7 +966,7 @@ a{color:inherit}
 <sc-if value="{{isCart}}" hint-placeholder-val="{{false}}">
 <section style="padding:56px 0 96px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:24px;max-width:780px">
-<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><span class="eyebrow">Cart</span><h2 class="h2">{{L.cartTitle}}</h2></div>
+<div style="display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:20px"><h2 class="h2 mh2">Cart</h2></div>
 <sc-if value="{{cartEmpty}}" hint-placeholder-val="{{false}}"><div class="ph">{{L.cartEmpty}}</div><div><button class="btn" onClick="{{goShop}}">{{L.goShopBtn}}</button></div></sc-if>
 <sc-if value="{{cartHas}}" hint-placeholder-val="{{false}}">
 <div class="card" style="padding:18px 22px;display:flex;flex-direction:column;gap:10px;background:var(--sand);border-color:var(--sand)">
@@ -1113,16 +1112,17 @@ a{color:inherit}
 <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:15px;margin-bottom:10px">{{L.support}}</span>
 <button class="ic" onClick="{{goQna}}" style="justify-content:flex-start;padding:0;color:var(--muted)">Q&amp;A</button>
 <button class="ic" onClick="{{goCs}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.svc}}</button>
-<button class="ic" onClick="{{pgNotice}}" style="justify-content:flex-start;padding:0;color:var(--muted)">공지사항</button>
-<button class="ic" onClick="{{pgFaq}}" style="justify-content:flex-start;padding:0;color:var(--muted)">자주 묻는 질문</button>
-<button class="ic" onClick="{{pgGuide}}" style="justify-content:flex-start;padding:0;color:var(--muted)">이용안내</button>
-<button class="ic" onClick="{{pgTerms}}" style="justify-content:flex-start;padding:0;color:var(--muted)">이용약관 · 개인정보</button>
+<button class="ic" onClick="{{pgNotice}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fNotice}}</button>
+<button class="ic" onClick="{{pgFaq}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fFaq}}</button>
+<button class="ic" onClick="{{goRv}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fReview}}</button>
+<button class="ic" onClick="{{pgGuide}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fGuide}}</button>
+<button class="ic" onClick="{{pgTerms}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fTerms}}</button>
 </div>
 <div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:15px;margin-bottom:10px">{{L.house}}</span>
 <button class="ic" onClick="{{goStory}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.story}}</button>
-<button class="ic" onClick="{{pgPome}}" style="justify-content:flex-start;padding:0;color:var(--muted)">포메 소개</button>
-<button class="ic" onClick="{{pgLookGo}}" style="justify-content:flex-start;padding:0;color:var(--muted)">룩북</button>
-<button class="ic" onClick="{{pgEvent}}" style="justify-content:flex-start;padding:0;color:var(--muted)">이벤트</button>
+<button class="ic" onClick="{{pgPome}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fPome}}</button>
+<button class="ic" onClick="{{pgLookGo}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fLook}}</button>
+<button class="ic" onClick="{{pgEvent}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.fEvent}}</button>
 <button class="ic" onClick="{{goShop}}" style="justify-content:flex-start;padding:0;color:var(--muted)">{{L.all}}</button></div>
 </div>
 <div style="text-align:center;padding:12px 0 28px"><strong class="logo" style="font-size:44px">Biyulfit</strong></div>
@@ -1263,10 +1263,10 @@ var PAGES = {
     ['[안내] 키 155~160cm 전용 기장', '2026.12.08', '모든 바지는 155 · 158 · 160cm 기장으로 나눠 판매해요. 내 키에 맞는 기장을 고르면 따로 수선하지 않아도 돼요.'],
     ['[안내] 학습용 가상 쇼핑몰', '2026.11.30', '이 페이지는 학교 과제용 데모예요. 실제 판매·결제는 이루어지지 않으며 상품·가격·계좌 정보는 모두 예시입니다.']
   ] },
-  event: { eye: 'Event', title: '이벤트', intro: '12월 한정으로 진행하는 비율핏 이벤트예요.', mode: 'cards', rows: [
-    ['12월 한정 무료배송', 'FREE SHIPPING', '12월 한 달 동안 최소 주문금액 없이 무료배송이에요.', '쇼핑하러 가기', 'shop'],
-    ['첫 구매 3,000원 쿠폰', 'COUPON', '첫 구매에 쓸 수 있는 3,000원 쿠폰이에요. 계정당 한 번만 사용할 수 있어요.', '쿠폰 받기', 'coupon'],
-    ['30초 게임하고 적립금 받기', 'GAME', '바지 입은 포메 친구들을 30초 동안 잡아보세요. 20점 1,000P, 30점 2,000P, 40점 3,000P!', '게임하러 가기', 'game']
+  event: { eye: 'Event', title: '이벤트', intro: '', mode: 'cards', rows: [
+    ['12월 한정 무료배송', '🎄 FREE SHIPPING', '최소 금액 없이 무료배송', '쇼핑하러 가기', 'shop'],
+    ['첫 구매 3,000원 쿠폰', '🎁 COUPON', '계정당 1회 사용', '쿠폰 받기', 'coupon'],
+    ['30초 게임하고 적립금 받기', '⭐ GAME', '20점 1,000P · 30점 2,000P · 40점 3,000P', '게임하러 가기', 'game']
   ] },
   faq: { eye: 'FAQ', title: '자주 묻는 질문', intro: '고객님들이 가장 많이 물어보시는 내용이에요.', mode: 'acc', rows: [
     ['내 기장은 어떻게 고르나요?', '기장', '키 155cm 전후면 155용, 158cm 전후면 158용, 160cm 전후면 160용을 추천해요. 사이즈 가이드에서 키·체중·치수를 입력하면 자동으로 추천해 드려요.'],
@@ -1298,9 +1298,9 @@ var PAGES = {
   ] }
 };
 var LOOKS = [
-  { img: 'images/ee8e0148641139b4cb758a684e495471.png', label: 'Discover Life-Fit Bootcut Denim', pid: 'p6' },
-  { img: 'images/9a9885ffc14a2d451604fa116d087696.png', label: 'Discover Fluffy Wide Training Pants', pid: 'p10' },
-  { img: 'images/c8d898a745b89cf0134d94644d150f31.png', label: 'Discover Volume-Fit Black Shorts', pid: 'p11' }
+  { img: 'images/ee8e0148641139b4cb758a684e495471.png', label: '인생핏 하이웨스트 블랙 부츠컷 데님', pid: 'p6' },
+  { img: 'images/9a9885ffc14a2d451604fa116d087696.png', label: '폭닥 아이보리 와이드 트레이닝 팬츠', pid: 'p10' },
+  { img: 'images/c8d898a745b89cf0134d94644d150f31.png', label: '볼륨핏 힙업 블랙 숏팬츠', pid: 'p11' }
 ];
 // 히어로 슬라이드: 모델 이미지는 여기서 교체/추가하세요 (img는 업로드한 주소)
 var SLIDES = [
@@ -1348,6 +1348,20 @@ ko: {
   fSize: '내 사이즈 추천 받기', fSizeSub: '키·체중·치수로 사이즈와 기장을 골라드려요.', fCpnSub: '장바구니에서 자동으로 할인돼요.', fBest: '베스트 셀러', fBestSub: '가장 사랑받는 비율 바지를 만나보세요.',
   langLbl: '언어', support: '고객 지원', svc: '고객 서비스', adm: '관리자(데모)', house: '비율핏 하우스', story: '브랜드 스토리', all: '전체 상품',
   disc: '이 페이지는 학습용 데모이며 실제 판매·결제가 이루어지지 않습니다. 브랜드명, 상품, 가격, 할인, 사이즈, 계좌 정보는 모두 예시이고 모델 이미지는 AI로 생성되었으며 일부 상품 이미지는 일러스트(임시)입니다.',
+  fNotice: '공지사항',
+  fFaq: '자주 묻는 질문',
+  fReview: '리뷰',
+  fGuide: '이용안내',
+  fTerms: '이용약관 · 개인정보',
+  fPome: '포메 소개',
+  fLook: '룩북',
+  fEvent: '이벤트',
+  ytText: '비율핏의 쇼츠 3편과 홍보 영상, 모든 걸 유튜브에서 만나보세요!',
+  ytBtn: '유튜브 채널 바로가기',
+  shortsW: '쇼츠',
+  qrShop: '쇼핑몰',
+  qrGame: '게임 바로가기',
+  vidFail: '영상을 재생할 수 없는 브라우저예요.',
   menuNote: '학습용 데모 · AI 생성 이미지 사용', popTag: '155~160cm 전용 비율 바지', popA: '수선 없이,', popB: '딱 맞는 기장', popSub: '기장 155·158·160 세 가지, 내 키에 맞춰 골라요', popToday: '오늘 하루 보지 않기',
   qbar1: '궁금한 건 문의 남겨주세요', qbar2: '사이즈·기장·배송 무엇이든 물어보세요',
   mHome: '홈', mShop: '상품', mSet: '숏팬츠', mWide: '와이드 팬츠', mStraight: '일자 팬츠', mBoot: '부츠컷 팬츠', mTrain: '트레이닝 팬츠', m155: '155용 기장', m158: '158용 기장', m160: '160용 기장', mSize: '사이즈 추천', mStory: '브랜드 스토리', mSvc: '고객 서비스', mWish: '관심상품', mCart: '장바구니',
@@ -1415,6 +1429,20 @@ en: {
   fSize: 'Get my size recommendation', fSizeSub: 'We pick your size and length from your height, weight and measurements.', fCpnSub: 'Applied automatically in your cart.', fBest: 'Best sellers', fBestSub: 'Meet our most loved proportion pants.',
   langLbl: 'Language', support: 'Support', svc: 'Customer service', adm: 'Admin (demo)', house: 'Biyulfit House', story: 'Brand story', all: 'All products',
   disc: 'This page is a learning demo and no real sales or payments take place. Brand name, products, prices, discounts, sizes and account details are all samples, model images are AI-generated, and some product images are temporary illustrations.',
+  fNotice: 'Notice',
+  fFaq: 'FAQ',
+  fReview: 'Reviews',
+  fGuide: 'Shopping guide',
+  fTerms: 'Terms · Privacy',
+  fPome: 'Meet Pomé',
+  fLook: 'Lookbook',
+  fEvent: 'Events',
+  ytText: 'Watch Biyulfit\'s 3 Shorts and the promo video on YouTube!',
+  ytBtn: 'Go to YouTube channel',
+  shortsW: 'Shorts',
+  qrShop: 'Shop',
+  qrGame: 'Play the game',
+  vidFail: 'Your browser cannot play this video.',
   menuNote: 'Learning demo · AI-generated images', popTag: 'Proportion pants for 155–160cm', popA: 'No tailoring,', popB: 'just the right length', popSub: 'Three lengths — 155, 158 and 160 — pick the one for your height', popToday: 'Do not show today',
   qbar1: 'Questions? Leave us a message', qbar2: 'Ask about size, length or shipping',
   mHome: 'Home', mShop: 'Shop', mSet: 'Shorts', mWide: 'Wide pants', mStraight: 'Straight pants', mBoot: 'Bootcut pants', mTrain: 'Training pants', m155: 'Length for 155', m158: 'Length for 158', m160: 'Length for 160', mSize: 'Size guide', mStory: 'Brand story', mSvc: 'Customer service', mWish: 'Wishlist', mCart: 'Cart',
@@ -1482,6 +1510,20 @@ ja: {
   fSize: 'サイズ提案を受ける', fSizeSub: '身長・体重・寸法からサイズと丈を選びます。', fCpnSub: 'カートで自動的に割引されます。', fBest: 'ベストセラー', fBestSub: 'いちばん愛されているバランスパンツをご覧ください。',
   langLbl: '言語', support: 'カスタマーサポート', svc: 'カスタマーサービス', adm: '管理者(デモ)', house: 'ビユルフィット ハウス', story: 'ブランドストーリー', all: 'すべての商品',
   disc: 'このページは学習用のデモで、実際の販売・決済は行われません。ブランド名、商品、価格、割引、サイズ、口座情報はすべてサンプルで、モデル画像はAIで生成されており、一部の商品画像は仮のイラストです。',
+  fNotice: 'お知らせ',
+  fFaq: 'よくある質問',
+  fReview: 'レビュー',
+  fGuide: 'ご利用案内',
+  fTerms: '利用規約・個人情報',
+  fPome: 'ポメ紹介',
+  fLook: 'ルックブック',
+  fEvent: 'イベント',
+  ytText: 'Biyulfitのショート3本とプロモーション動画をYouTubeでご覧ください!',
+  ytBtn: 'YouTubeチャンネルへ',
+  shortsW: 'ショート',
+  qrShop: 'ショップ',
+  qrGame: 'ゲームへ',
+  vidFail: 'このブラウザでは動画を再生できません。',
   menuNote: '学習用デモ · AI生成画像を使用', popTag: '155〜160cm専用バランスパンツ', popA: 'お直し不要、', popB: 'ぴったりの丈', popSub: '丈は155・158・160の3種類、身長に合わせて選べます', popToday: '今日は表示しない',
   qbar1: 'ご不明な点はお問い合わせください', qbar2: 'サイズ・丈・配送など何でもご質問ください',
   mHome: 'ホーム', mShop: '商品', mSet: 'ショートパンツ', mWide: 'ワイドパンツ', mStraight: 'ストレートパンツ', mBoot: 'ブーツカットパンツ', mTrain: 'トレーニングパンツ', m155: '155cm用の丈', m158: '158cm用の丈', m160: '160cm用の丈', mSize: 'サイズ提案', mStory: 'ブランドストーリー', mSvc: 'カスタマーサービス', mWish: 'お気に入り', mCart: 'カート',
@@ -1549,6 +1591,20 @@ zh: {
   fSize: '获取我的尺码推荐', fSizeSub: '根据身高、体重和尺寸为你挑选尺码和裤长。', fCpnSub: '将在购物车中自动抵扣。', fBest: '热销榜', fBestSub: '来看看最受喜爱的比例裤。',
   langLbl: '语言', support: '客户支持', svc: '客户服务', adm: '管理员(演示)', house: 'Biyulfit 之家', story: '品牌故事', all: '全部商品',
   disc: '本页面为学习用演示,不会发生实际销售或支付。品牌名、商品、价格、折扣、尺码和账户信息均为示例,模特图片由AI生成,部分商品图片为临时插画。',
+  fNotice: '公告',
+  fFaq: '常见问题',
+  fReview: '评价',
+  fGuide: '使用指南',
+  fTerms: '使用条款·个人信息',
+  fPome: 'Pomé介绍',
+  fLook: '穿搭图集',
+  fEvent: '活动',
+  ytText: '在YouTube观看Biyulfit的3支短视频和宣传视频!',
+  ytBtn: '前往YouTube频道',
+  shortsW: '短视频',
+  qrShop: '商城',
+  qrGame: '进入游戏',
+  vidFail: '您的浏览器无法播放此视频。',
   menuNote: '学习用演示 · 使用AI生成图片', popTag: '155~160cm专属比例裤', popA: '无需改裤脚,', popB: '刚刚好的裤长', popSub: '裤长有155、158、160三种,按你的身高选择', popToday: '今天不再显示',
   qbar1: '有疑问请留言咨询', qbar2: '尺码、裤长、配送,都可以问',
   mHome: '首页', mShop: '商品', mSet: '短裤', mWide: '阔腿裤', mStraight: '直筒裤', mBoot: '喇叭裤', mTrain: '运动裤', m155: '155cm款裤长', m158: '158cm款裤长', m160: '160cm款裤长', mSize: '尺码推荐', mStory: '品牌故事', mSvc: '客户服务', mWish: '收藏', mCart: '购物车',
@@ -1599,7 +1655,7 @@ class Component extends DCLogic {
     this.state = {
       view: 'home', detailId: 'p1', from: '', tab: 'detail', qty: 1,
       slide: 0, menuOpen: false, menuSub: false, popOpen: true, popTab: 'ship', popSkip: false, qbarOpen: true, homeTab: 'all',
-      pg: 'notice', pgOpen: -1, cat: 'all', shopMode: 'all', sort: 'default', wish: {}, coupon: false,
+      rvs: [], rvf: { title: '', body: '', prod: 'p6' }, rvMsg: '', pg: 'notice', pgOpen: -1, cat: 'all', shopMode: 'all', sort: 'default', wish: {}, coupon: false,
       cart: [],
       f: { height: '158', weight: '', waist: '', hip: '', thigh: '', fit: 'regular' },
       rec: null, recErr: '', pref: null, opt: {},
@@ -1607,13 +1663,23 @@ class Component extends DCLogic {
       orderErr: '', orders: [], lastNo: '',
       qnas: [], qMode: 'list', qOpen: 0, qUnlocked: {}, qPwTry: '', qViewErr: '', qAgree: false, qSecret: true, qBold: false, qItal: false, qAlign: 'left', qSize: '14', qf: { name: '', cat: '상품문의', sub: '문의합니다 * (상품문의)', body: QBODY0, pw: '', f1: '', f2: '' }, qErr: '',
       alerts: [], alertEmail: '', alertErr: '',
-      ba: 'ratio', modelOpen: false, toast: '', lang: 'ko', langOpen: false, ftLang: false,
+      ba: 'ratio', modelOpen: false, gradeOpen: false, toast: '', lang: 'ko', langOpen: false, ftLang: false,
       myTab: 'home', myMsg: '', ad: { label: '', name: '', phone: '', addr: '' }, addrEdit: -1, addrs: [], recent: [], nmv: null, pwf: { o: '', n: '', n2: '' }, user: null, accounts: [], authTab: 'login', au: { name: '', email: '', pw: '', pw2: '' }, authErr: '', authOk: ''
     };
   }
 
   componentDidMount() {
     var self = this;
+    try {
+      this._promoScroll = function () {
+        var v = document.querySelector('#home-promo video'); if (!v) return;
+        var r = v.getBoundingClientRect(), vh = window.innerHeight || 800;
+        var vis = r.top < vh * 0.7 && r.bottom > vh * 0.3;
+        if (vis && v.paused && !v._userPaused && !v._autoDone) { v.muted = true; var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); v._autoDone = true; }
+        if (!vis && !v.paused && v._autoDone) { v.pause(); v._autoDone = false; }
+      };
+      window.addEventListener('scroll', this._promoScroll, { passive: true });
+    } catch (e) {}
     this.timer = setInterval(function () {
       self.setState({ slide: (self.state.slide + 1) % SLIDES.length });
     }, 5500);
@@ -1623,6 +1689,7 @@ class Component extends DCLogic {
       var hide = window.localStorage.getItem('biyulfit_pop_day');
       if (hide === new Date().toDateString()) this.setState({ popOpen: false });
     } catch (e) {}
+    try { var rv0 = JSON.parse(window.localStorage.getItem('biyulfit_reviews') || '[]'); if (Array.isArray(rv0)) this.setState({ rvs: rv0 }); } catch (e) {}
     try {
       var ad0 = JSON.parse(window.localStorage.getItem('biyulfit_addrs') || '[]'); var rc0 = JSON.parse(window.localStorage.getItem('biyulfit_recent') || '[]');
       this.setState({ addrs: Array.isArray(ad0) ? ad0 : [], recent: Array.isArray(rc0) ? rc0 : [] });
@@ -1836,6 +1903,7 @@ class Component extends DCLogic {
   renderVals() {
     var self = this, s = this.state;
     var L = Object.assign({}, I18N.ko, I18N[s.lang] || {});
+    window.__biyLang = s.lang; if (window.__biyTr) window.__biyTr();
     CUR = s.lang;
     var t = this.totals();
     var last = s.orders.filter(function (x) { return x.no === s.lastNo; })[0] || null;
@@ -1995,8 +2063,7 @@ class Component extends DCLogic {
       { en: 'NOTICE', go: function () { self.go('pg', { pg: 'notice', pgOpen: 0 }); }, gap: 28 },
       { en: 'FAQ', go: function () { self.go('pg', { pg: 'faq', pgOpen: 0 }); }, gap: 0 },
       { en: 'GUIDE', go: function () { self.go('pg', { pg: 'guide', pgOpen: -1 }); }, gap: 0 },
-      { en: 'POMÉ', go: function () { self.go('pg', { pg: 'pome', pgOpen: -1 }); }, gap: 0 },
-      { en: 'REVIEW', go: function () { self.go('home'); setTimeout(function () { try { var el = document.getElementById('home-reviews'); if (el) el.scrollIntoView({ block: 'start' }); } catch (e) {} }, 60); }, gap: 0 },
+      { en: 'REVIEW', go: function () { self.go('rv', { rvMsg: '' }); }, gap: 0 },
       { en: 'Q&A', go: function () { self.go('qna'); }, gap: 0 },
       { en: 'WISHLIST', go: function () { self.go('wish'); }, gap: 28 },
       { en: 'CART', go: function () { self.go('cart'); }, gap: 0 }
@@ -2016,9 +2083,22 @@ class Component extends DCLogic {
         return { name: p9.name, priceT: p9.priceT, origT: p9.origT, pct: p9.pct, top: KNIT.top.map(row), bottom: KNIT.bottom.map(row) };
       })(),
       isHome: s.view === 'home', isShop: s.view === 'shop', isDetail: s.view === 'detail', isSize: s.view === 'size', isStory: s.view === 'story', isWish: s.view === 'wish',
-      isQna: s.view === 'qna', isCs: s.view === 'cs', isPg: s.view === 'pg',
+      isQna: s.view === 'qna', isCs: s.view === 'cs', isPg: s.view === 'pg', isRv: s.view === 'rv',
+      rvRows: s.rvs.map(function (r) { return { title: r.title, body: r.body, meta: r.meta + ' · 내가 쓴 리뷰' }; }).concat(L.homeRv || []),
+      rvProds: PRODUCTS.map(function (p) { return { v: p.id, t: p.name, sel: s.rvf.prod === p.id }; }),
+      rvf: s.rvf, rvh: { title: this.bind('rvf', 'title'), body: this.bind('rvf', 'body'), prod: this.bind('rvf', 'prod') },
+      hasRvMsg: !!s.rvMsg, rvMsg: s.rvMsg,
+      rvSubmit: function () {
+        var f = self.state.rvf;
+        if (!f.title.trim() || !f.body.trim()) { self.setState({ rvMsg: '제목과 내용을 입력해 주세요.' }); return; }
+        var p = PRODUCTS.filter(function (x) { return x.id === f.prod; })[0];
+        var item = { title: f.title.trim(), body: f.body.trim(), meta: (p ? p.name : '') + (self.state.user ? ' · ' + self.state.user.name : '') };
+        var l = [item].concat(self.state.rvs);
+        self.setState({ rvs: l, rvf: { title: '', body: '', prod: f.prod }, rvMsg: '리뷰를 등록했어요.' });
+        try { window.localStorage.setItem('biyulfit_reviews', JSON.stringify(l)); } catch (e) {}
+      },
       pgEye: PAGES[s.pg].eye, pgTitle: PAGES[s.pg].title, pgIntro: PAGES[s.pg].intro,
-      pgAcc: PAGES[s.pg].mode === 'acc', pgCards: PAGES[s.pg].mode === 'cards', pgLook: PAGES[s.pg].mode === 'look',
+      pgEvt: s.pg === 'event', pgPomeP: s.pg === 'pome', pgAcc: PAGES[s.pg].mode === 'acc', pgCards: PAGES[s.pg].mode === 'cards', pgLook: PAGES[s.pg].mode === 'look',
       pgRows: PAGES[s.pg].rows.map(function (r, i) {
         var act = r[4], btn = r[3];
         return { h: r[0], sub: r[1], p: r[2], open: s.pgOpen === i, toggle: function () { self.setState({ pgOpen: self.state.pgOpen === i ? -1 : i }); },
@@ -2036,7 +2116,7 @@ class Component extends DCLogic {
       wishCount: wishCount > 0 ? String(wishCount) : '',
       openMenu: function () { self.setState({ menuOpen: true }); },
       closeMenu: function () { self.setState({ menuOpen: false }); },
-      shopEye: shopHd[0], shopHead: shopHd[1], menuOpen: s.menuOpen, menuItems: menuItems, navItems: menuItems.filter(function (m) { return ['BEST', 'NEW ARRIVALS', 'TRAINING', 'SHORTS', 'SIZE GUIDE', 'LOOKBOOK', 'EVENT', '[ MADE ]', 'Q&A'].indexOf(m.en) >= 0; }),
+      shopEye: shopHd[0], shopHead: shopHd[1], menuOpen: s.menuOpen, menuItems: menuItems, navItems: menuItems.filter(function (m) { return ['BEST', 'NEW ARRIVALS', 'SIZE GUIDE', 'EVENT', '[ MADE ]', 'Q&A'].indexOf(m.en) >= 0; }).map(function (m) { return m.en === 'EVENT' ? Object.assign({}, m, { en: 'EVENT ❄️' }) : m; }),
       popOpen: s.popOpen, qbarOpen: s.qbarOpen && !s.popOpen,
       popShip: s.popTab === 'ship', popGame: s.popTab === 'game', popSize: s.popTab === 'size',
       popBgShip: s.popTab === 'ship' ? '#ffffff' : '#e9e3d8', popBgGame: s.popTab === 'game' ? '#ffffff' : '#e9e3d8', popBgSize: s.popTab === 'size' ? '#ffffff' : '#e9e3d8',
@@ -2053,7 +2133,7 @@ class Component extends DCLogic {
       slides: slides, dots: dots, looks: looks,
       prevSlide: function () { self.setState({ slide: (self.state.slide + SLIDES.length - 1) % SLIDES.length }); },
       nextSlide: function () { self.setState({ slide: (self.state.slide + 1) % SLIDES.length }); },
-      goHome: function () { self.go('home'); },
+      goHome: function () { self.go('home'); }, goRv: function () { self.go('rv', { rvMsg: '' }); },
       goShop: function () { self.go('shop'); },
       goSize: function () { self.go('size', { from: '' }); },
       goSizeFromDetail: function () { self.go('size', { from: self.state.detailId }); },
@@ -2115,6 +2195,10 @@ class Component extends DCLogic {
       lenRows: LENS.map(function (l) { return { label: L['len' + l.k], cm: l.cm }; }),
       modelOpen: s.modelOpen, modelBtn: s.modelOpen ? '운영 모델 닫기' : '운영 모델 보기 (과제 설명용)',
       toggleModel: function () { self.setState({ modelOpen: !self.state.modelOpen }); },
+      gradeOpen: s.gradeOpen, toggleGrade: function () { self.setState({ gradeOpen: !self.state.gradeOpen }); },
+      gradeArrow: s.gradeOpen ? '▲' : '▼',
+      gradeRows: [['yellow', 'Yellow', true], ['red', 'Red', false], ['green', 'Green', false], ['blue', 'Blue', false], ['purple', 'Purple', false], ['black', 'Black', false]].map(function (g) { return { e: '🐥', n: g[1], cur: g[2], cls: 'gde gc-' + g[0] }; }),
+      cpnDone: !!(s.coupon || this.cpnUsed()), cpnNotDone: !(s.coupon || this.cpnUsed()), cpnStateT: this.cpnUsed() ? '사용 완료' : '다운로드 완료',
       alertEmail: s.alertEmail, hasAlertErr: !!s.alertErr, alertErr: s.alertErr,
       isAuth: s.view === 'auth', isLoggedIn: !!s.user, isLoggedOut: !s.user, isLoginTab: s.authTab === 'login', isSignupTab: s.authTab === 'signup',
       isMy: s.view === 'my' && !!s.user, goMy: function () { self.go('my', { authOk: '' }); },
@@ -2298,5 +2382,68 @@ class Component extends DCLogic {
   }
 }
 </script>
+
+<script>
+/* biyulfit-i18n-dom: 번역 선택 시 한국어로 남은 화면 문구를 영어·일본어·중국어로 바꿔 보여줘요 */
+(function () {
+  var TR = {"김*현":["Kim*Hyun","キム*ヒョン","金*贤"],"박*아":["Park*Ah","パク*ア","朴*雅"],"(주)비율핏":["Biyulfit Inc.","(株)Biyulfit","Biyulfit有限公司"],"강서아":["Seoa Kang","カン・ソア","姜徐雅"],"14011 경기도 안양시 만안구 양화로 37번길 34":["34, Yanghwa-ro 37beon-gil, Manan-gu, Anyang-si, Gyeonggi-do 14011","14011 京畿道 安養市 萬安区 楊花路37番ギル 34","14011 京畿道安养市万安区杨花路37街34号"],"(최근 3개월 기준)":["(last 3 months)","(直近3か月)","(最近3个月)"],"+ 무료배송":["+ Free shipping","+ 送料無料","+ 免运费"],"- 0.3% 즉시할인 + 30% 소득공제 혜택은 예시 문구예요.":["- The 0.3% instant discount and 30% tax deduction are sample text.","- 0.3%即時割引と30%所得控除の特典は例文です。","- 0.3%即时折扣和30%所得扣除优惠为示例文案。"],"- 간편결제(페이) 창이 열린 것처럼 바로 결제가 완료되는 모의 결제예요.":["- A mock payment that completes right away, as if a pay-app window had opened.","- ペイ画面が開いたようにすぐ決済が完了する模擬決済です。","- 模拟支付,如同弹出支付窗口般立即完成。"],"- 계좌 비밀번호 입력 없이 바로 결제되는 모의 결제예요.":["- A mock payment that completes without entering an account password.","- 口座の暗証番号を入力せずにすぐ決済される模擬決済です。","- 模拟支付,无需输入账户密码即可完成。"],"- 소액 결제의 경우 PG사 정책에 따라 결제 금액 제한이 있을 수 있습니다.":["- Small payments may be limited depending on the payment gateway's policy.","- 少額決済の場合、PG会社の方針により決済金額に制限がある場合があります。","- 小额支付可能因支付网关政策而有金额限制。"],"- 실제 아이디·비밀번호는 입력하지 마세요.":["- Do not enter a real ID or password.","- 実際のIDやパスワードは入力しないでください。","- 请勿输入真实账号和密码。"],"- 실제 카드번호는 입력하지 않는 모의 결제예요.":["- A mock payment; no real card number is entered.","- 実際のカード番号を入力しない模擬決済です。","- 模拟支付,无需输入真实卡号。"],"- 취소·교환·반품은 고객 서비스 안내에 따라 상품 수령 후 7일 이내에 신청할 수 있어요.":["- Cancellations, exchanges and returns can be requested within 7 days of receipt, per the customer service guide.","- キャンセル・交換・返品は、カスタマーサービスの案内に従い商品受け取り後7日以内に申請できます。","- 取消、换货、退货可按客服说明在收货后7天内申请。"],"- 학습용 데모예요. 실제 이름·연락처는 쓰지 마세요. 작성한 리뷰는 이 기기의 브라우저에만 저장돼요.":["- This is a learning demo. Do not use a real name or contact. Reviews are saved only in this device's browser.","- 学習用デモです。実際の名前・連絡先は書かないでください。書いたレビューはこの端末のブラウザにのみ保存されます。","- 这是学习用演示。请勿填写真实姓名和联系方式。评价仅保存在此设备的浏览器中。"],"- 학습용 데모예요. 실제 이름·주소·전화번호 대신 예시 값을 입력하세요.":["- This is a learning demo. Enter sample values instead of a real name, address or phone number.","- 学習用デモです。実際の名前・住所・電話番号の代わりに例の値を入力してください。","- 这是学习用演示。请输入示例内容,而非真实姓名、地址和电话。"],"- 학습용 데모예요. 실제로 쓰는 비밀번호는 사용하지 마세요.":["- This is a learning demo. Do not use a password you really use.","- 学習用デモです。実際に使っているパスワードは使わないでください。","- 这是学习用演示。请勿使用你实际使用的密码。"],"0장":["0","0枚","0张"],"1장":["1","1枚","1张"],"1. 수집 항목: 작성자, 비밀번호, 문의 내용(첨부파일 이름)\n2. 수집·이용 목적: 문의 접수 및 답변, 비밀글 본인 확인\n3. 보유·이용 기간: 문의 처리 완료 후 게시물 삭제 시까지\n4. 동의를 거부할 수 있으나, 거부 시 문의 등록이 제한돼요.":["1. Items collected: author, password, inquiry content (attachment name)\n2. Purpose: receiving and answering inquiries, verifying owners of private posts\n3. Retention: until the post is deleted after the inquiry is handled\n4. You may refuse consent, but inquiries cannot be submitted if you do.","1. 収集項目:作成者、パスワード、お問い合わせ内容(添付ファイル名)\n2. 収集・利用目的:お問い合わせの受付と回答、非公開投稿の本人確認\n3. 保有・利用期間:お問い合わせ処理完了後、投稿削除まで\n4. 同意を拒否できますが、拒否した場合はお問い合わせの登録が制限されます。","1. 收集项目:作者、密码、咨询内容(附件名称)\n2. 收集·使用目的:受理并回复咨询、确认私密帖本人\n3. 保存·使用期限:咨询处理完毕后至帖子删除为止\n4. 您可以拒绝同意,但拒绝后将无法提交咨询。"],"12월 한 달 동안 최소 주문금액 없이 무료배송으로 보내드려요. 결제 후 2~3일 이내에 출고돼요.":["Free shipping all December with no minimum order. Orders ship within 2–3 days of payment.","12月の1か月間、最低注文金額なしで送料無料でお届けします。決済後2~3日以内に出荷されます。","12月整月无最低消费,免运费配送。付款后2~3天内发货。"],"12월 한 달간 최소 주문금액 없이 무료배송이에요. 결제 후 2~3일 이내에 출고돼요.":["Free shipping all December with no minimum order. Orders ship within 2–3 days of payment.","12月の1か月間、最低注文金額なしで送料無料です。決済後2~3日以内に出荷されます。","12月整月无最低消费,免运费。付款后2~3天内发货。"],"12월 한정 무료배송":["December-only free shipping","12月限定 送料無料","12月限定免运费"],"155~160cm만을 위해 만든 비율 바지":["Proportion pants made only for 155–160cm","155~160cmだけのために作ったバランスパンツ","专为155~160cm打造的比例裤"],"155용":["For 155","155用","155适用"],"158용":["For 158","158用","158适用"],"160용":["For 160","160用","160适用"],"160cm 사장님과 함께 비율핏을 안내하는 포메라니안 캐릭터예요. 아담한 옷가게의 마스코트로 쇼츠와 게임에 등장해요.":["A Pomeranian character who guides you through Biyulfit with our 160cm owner. The mascot of our little clothing shop, he appears in the Shorts and the game.","160cmの社長と一緒にBiyulfitを案内するポメラニアンのキャラクターです。小さな洋服店のマスコットで、ショートやゲームに登場します。","与160cm的老板一起介绍Biyulfit的博美犬角色。作为小小服装店的吉祥物,出现在短视频和游戏中。"],"160cm인데 롱 기장 괜찮을까요? 굽 있는 부츠를 신을 예정이에요.":["I'm 160cm. Would the long length be okay? I plan to wear heeled boots.","160cmですがロング丈で大丈夫でしょうか?ヒールのあるブーツを履く予定です。","我160cm,穿长款可以吗?打算配有跟的靴子。"],"20점 1,000P · 30점 2,000P · 40점 3,000P":["20 pts 1,000P · 30 pts 2,000P · 40 pts 3,000P","20点 1,000P · 30点 2,000P · 40点 3,000P","20分 1,000P · 30分 2,000P · 40分 3,000P"],"2개월 (무이자)":["2 months (interest-free)","2か月(無利子)","2个月(免息)"],"3,000원":["₩3,000","3,000ウォン","3,000韩元"],"30초 게임 적립":["30-sec game reward","30秒ゲーム積立","30秒游戏积分"],"30초 게임 하러 가기":["Play the 30-sec game","30秒ゲームをする","去玩30秒游戏"],"30초 게임에서 20점 이상이면 적립금을 받아요. 20점 1,000P, 30점 2,000P, 40점 3,000P이고 장바구니에서 자동으로 차감돼요.":["Score 20+ in the 30-second game to earn points: 20 pts 1,000P, 30 pts 2,000P, 40 pts 3,000P, applied automatically in your cart.","30秒ゲームで20点以上なら積立金がもらえます。20点1,000P、30点2,000P、40点3,000Pで、カートで自動的に差し引かれます。","30秒游戏得20分以上即可获得积分。20分1,000P、30分2,000P、40分3,000P,在购物车中自动抵扣。"],"30초 게임에서 바지 입은 포메 친구들을 잡으면 적립금을 받을 수 있어요.":["Catch the Pomé friends in pants in the 30-second game to earn points.","30秒ゲームでパンツをはいたポメ友だちをつかまえると積立金がもらえます。","在30秒游戏中抓住穿裤子的博美朋友就能获得积分。"],"30초 게임에서 받은 적립금은 장바구니에서 자동으로 차감돼요.":["Points earned in the 30-second game are deducted automatically in your cart.","30秒ゲームでもらった積立金はカートで自動的に差し引かれます。","30秒游戏中获得的积分会在购物车中自动抵扣。"],"30초 게임하고 적립금 받기":["Play the 30-sec game, earn points","30秒ゲームで積立金をもらおう","玩30秒游戏赚积分"],"3개월 (무이자)":["3 months (interest-free)","3か月(無利子)","3个月(免息)"],"6개월":["6 months","6か月","6个月"],"::: 선택해 주세요. :::":["::: Please select. :::","::: 選択してください。 :::","::: 请选择。 :::"],"Biyulfit 홈":["Biyulfit Home","Biyulfit ホーム","Biyulfit 首页"],"Demo Admin · 이 기기에 저장된 주문만 보여요":["Demo Admin · shows only orders saved on this device","Demo Admin · この端末に保存された注文のみ表示されます","Demo Admin · 仅显示保存在此设备上的订单"],"Q&A 남기기":["Write a Q&A","Q&Aを書く","留下Q&A"],"S · M · L · XL 중에서 허리·힙·허벅지 치수를 보고 고르면 돼요. 사이즈 가이드 페이지에서 치수표를 확인할 수 있어요.":["Choose from S · M · L · XL based on your waist, hip and thigh measurements. See the chart on the Size Guide page.","S・M・L・XLの中から、ウエスト・ヒップ・太ももの寸法を見て選べます。サイズガイドページで寸法表をご確認ください。","可根据腰围、臀围、大腿围在S·M·L·XL中选择。尺码表见尺码指南页面。"],"[BEST] 인생핏 하이웨스트 블랙 부츠컷 데님":["[BEST] Life-Fit High-Waist Black Bootcut Denim","[BEST] 人生フィット ハイウエスト ブラック ブーツカットデニム","[BEST] 人生合身高腰黑色微喇牛仔裤"],"[안내] 12월 한정 무료배송":["[Notice] December-only free shipping","[案内] 12月限定 送料無料","[通知] 12月限定免运费"],"[안내] 키 155~160cm 전용 기장":["[Notice] Lengths made for 155–160cm","[案内] 身長155~160cm専用丈","[通知] 身高155~160cm专属裤长"],"[안내] 학습용 가상 쇼핑몰":["[Notice] Virtual shop for learning","[案内] 学習用バーチャルショップ","[通知] 学习用虚拟商城"],"[이벤트] 30초 게임 적립금":["[Event] 30-sec game points","[イベント] 30秒ゲーム積立金","[活动] 30秒游戏积分"],"[이벤트] 첫 구매 3,000원 쿠폰":["[Event] ₩3,000 first-order coupon","[イベント] 初回購入3,000ウォンクーポン","[活动] 首单3,000韩元优惠券"],"· 내가 쓴 리뷰":["· My review","· 私のレビュー","· 我写的评价"],"• 교환·반품: 수령 후 7일 이내, 착용·세탁 전 상품만 가능":["• Exchanges/returns: within 7 days of receipt, unworn and unwashed items only","• 交換・返品:受け取り後7日以内、着用・洗濯前の商品のみ可能","• 换货·退货:收货后7天内,仅限未穿着、未洗涤商品"],"• 단순 변심 반품 시 왕복 배송비는 고객 부담입니다":["• Round-trip shipping is paid by the customer for change-of-mind returns","• お客様都合の返品の場合、往復送料はお客様負担です","• 因个人原因退货,往返运费由顾客承担"],"• 배송: 결제 후 2~3일 이내 출고":["• Shipping: dispatched within 2–3 days of payment","• 配送:決済後2~3日以内に出荷","• 配送:付款后2~3天内发货"],"※ 학습용 가상 쇼핑몰이라 실제 배송·결제는 이루어지지 않아요.":["※ This is a virtual shop for learning; no real shipping or payment takes place.","※ 学習用バーチャルショップのため、実際の配送・決済は行われません。","※ 这是学习用虚拟商城,不会进行实际配送和支付。"],"↳ 비율핏 답변":["↳ Biyulfit's reply","↳ Biyulfitの回答","↳ Biyulfit的回复"],"✓ 0.3% 즉시할인 + 30% 소득공제":["✓ 0.3% instant discount + 30% tax deduction","✓ 0.3%即時割引 + 30%所得控除","✓ 0.3%即时折扣 + 30%所得扣除"],"❄️ 12월 한정 이벤트 ❄️":["❄️ December-only events ❄️","❄️ 12月限定イベント ❄️","❄️ 12月限定活动 ❄️"],"가상계좌":["Virtual account","仮想口座","虚拟账户"],"가운데 정렬":["Align center","中央揃え","居中对齐"],"간편결제":["Simple pay","かんたん決済","便捷支付"],"개인정보":["Privacy","個人情報","个人信息"],"개인정보 수집 및":["Collection of personal information and","個人情報の収集および","个人信息的收集及"],"개인정보 수집 및 이용 안내":["Personal information collection & use notice","個人情報の収集・利用のご案内","个人信息收集及使用说明"],"개인정보 수집 및 이용에 동의하십니까?":["Do you agree to the collection and use of personal information?","個人情報の収集・利用に同意しますか?","您是否同意个人信息的收集和使用?"],"개인정보 수집 및 이용에 동의해 주세요.":["Please agree to the collection and use of personal information.","個人情報の収集・利用に同意してください。","请同意个人信息的收集和使用。"],"개인정보 처리 안내":["Privacy notice","個人情報の取り扱いについて","个人信息处理说明"],"개인정보처리방침 동의":["Agree to privacy policy","個人情報処理方針に同意","同意隐私政策"],"게임 적립금 -":["Game points -","ゲーム積立金 -","游戏积分 -"],"게임 쿠폰":["Game coupon","ゲームクーポン","游戏优惠券"],"게임하러 가기":["Play the game","ゲームをする","去玩游戏"],"겨울 컬렉션 모델컷":["Winter collection model shot","ウィンターコレクション モデルカット","冬季系列模特图"],"결제":["Payment","決済","支付"],"결제 금액":["Amount paid","決済金額","支付金额"],"결제 수단":["Payment method","決済手段","支付方式"],"결제 예정 금액":["Amount due","お支払い予定金額","应付金额"],"결제 완료":["Paid","決済完了","支付完成"],"결제 완료 · 배송 준비 중":["Paid · preparing shipment","決済完了 · 配送準備中","支付完成 · 备货中"],"결제 일시":["Paid at","決済日時","支付时间"],"결제 후 2~3일 이내에 출고돼요. 12월 한 달 동안은 무료배송이에요.":["Ships within 2–3 days of payment. Shipping is free all December.","決済後2~3日以内に出荷されます。12月の間は送料無料です。","付款后2~3天内发货。12月整月免运费。"],"결제 후 2~3일 이내에 출고돼요. 수령 후 7일 이내에 교환·환불을 신청할 수 있어요.":["Ships within 2–3 days of payment. Exchanges/refunds can be requested within 7 days of receipt.","決済後2~3日以内に出荷されます。受け取り後7日以内に交換・返金を申請できます。","付款后2~3天内发货。收货后7天内可申请换货·退款。"],"결제가 완료되었습니다":["Your payment is complete","決済が完了しました","支付已完成"],"결제수단":["Payment method","決済手段","支付方式"],"결제수단 선택":["Choose a payment method","決済手段を選ぶ","选择支付方式"],"결제하기 ·":["Pay ·","決済する ·","支付 ·"],"계정당 1회 사용":["One use per account","アカウントにつき1回使用","每个账户限用1次"],"계좌번호 복사":["Copy account number","口座番号をコピー","复制账号"],"계좌번호를 복사했어요":["Account number copied","口座番号をコピーしました","已复制账号"],"고객 서비스":["Customer service","カスタマーサービス","客户服务"],"고객님들이 가장 많이 물어보시는 내용이에요.":["The questions customers ask most.","お客様からよくいただくご質問です。","顾客最常咨询的内容。"],"공개글":["Public post","公開投稿","公开帖"],"공개되는 페이지이므로 실제 이름·주소·전화번호·학번 같은 개인정보는 입력하지 마세요. 입력한 정보는 이 기기의 브라우저에만 저장돼요.":["This is a public page, so do not enter personal information such as a real name, address, phone number or student ID. Entered data is saved only in this device's browser.","公開されるページですので、実際の名前・住所・電話番号・学籍番号などの個人情報は入力しないでください。入力した情報はこの端末のブラウザにのみ保存されます。","此页面为公开页面,请勿输入真实姓名、地址、电话、学号等个人信息。输入的信息仅保存在此设备的浏览器中。"],"공지사항":["Notice","お知らせ","公告"],"관심상품":["Wishlist","お気に入り","收藏商品"],"교환 0":["Exchange 0","交換 0","换货 0"],"교환 · 환불":["Exchange · Refund","交換・返金","换货·退款"],"교환 · 환불은 어떻게 하나요?":["How do exchanges and refunds work?","交換・返金はどうすればいいですか?","如何换货和退款?"],"교환·환불":["Exchange/Refund","交換・返金","换货·退款"],"교환반품문의":["Exchange/return inquiry","交換返品のお問い合わせ","换货退货咨询"],"굵게":["Bold","太字","加粗"],"글꼴":["Font","フォント","字体"],"글쓰기":["Write","書く","写帖"],"글을 확인할 때 쓰는 비밀번호예요. 숫자 4자리 이상 입력해 주세요.":["This password is used to view the post. Enter at least 4 digits.","投稿を確認するときに使うパスワードです。数字4桁以上で入力してください。","这是查看帖子时使用的密码。请输入4位以上数字。"],"글자 크기":["Font size","文字サイズ","字号"],"금액 복사":["Copy amount","金額をコピー","复制金额"],"금액을 복사했어요":["Amount copied","金額をコピーしました","已复制金额"],"기록 없음 (이전 주문)":["No record (earlier order)","記録なし(以前の注文)","无记录(旧订单)"],"기울임":["Italic","斜体","斜体"],"기장":["Length","丈","裤长"],"기타문의":["Other inquiry","その他のお問い合わせ","其他咨询"],"나의 게시글":["My posts","私の投稿","我的帖子"],"나의 쇼핑 정보":["My shopping info","私のショッピング情報","我的购物信息"],"나의 위시리스트":["My wishlist","私のウィッシュリスト","我的心愿单"],"나의 주문처리 현황":["My order status","私の注文処理状況","我的订单处理状态"],"내 Q&A 문의":["My Q&A","私のQ&A","我的Q&A咨询"],"내 기장 고르기":["Pick my length","自分の丈を選ぶ","选择我的裤长"],"내 기장은 어떻게 고르나요?":["How do I choose my length?","自分の丈はどう選べばいいですか?","如何选择我的裤长?"],"내 사이즈 · 기장":["My size · length","私のサイズ・丈","我的尺码·裤长"],"내 사이즈 찾기":["Find my size","自分のサイズを探す","查找我的尺码"],"내 키에 딱 맞는 기장을 안내하고, 30초 게임에서 적립금 친구들로 만나요.":["He guides you to the length that fits your height, and you'll meet him as a points friend in the 30-second game.","身長にぴったりの丈を案内し、30秒ゲームでは積立金の友だちとして登場します。","为你推荐最适合你身高的裤长,在30秒游戏中化身积分朋友与你见面。"],"내용":["Content","内容","内容"],"높은 밑위가 허리를 잡아주고 다리 라인을 길게 이어줘요.":["The high rise shapes the waist and lengthens the leg line.","深い股上がウエストを引き締め、脚のラインを長く見せます。","高腰收出腰线,拉长腿部线条。"],"다리가 길어 보이는":["Makes legs look longer","脚が長く見える","显腿长的"],"다운로드 완료":["Downloaded","ダウンロード完了","下载完成"],"다음 단계로":["Next step","次のステップへ","下一步"],"다음 슬라이드":["Next slide","次のスライド","下一张"],"달라지는 핏":["a different fit","変わるフィット","不一样的版型"],"답변대기":["Awaiting reply","回答待ち","等待回复"],"답변완료":["Answered","回答済み","已回复"],"답변을 준비하고 있어요. 조금만 기다려 주세요.":["We're preparing a reply. Please wait a moment.","回答を準備しています。少々お待ちください。","正在准备回复,请稍等。"],"데모 데이터 모두 지우기":["Clear all demo data","デモデータをすべて削除","清除所有演示数据"],"데모 데이터를 지웠어요":["Demo data cleared","デモデータを削除しました","已清除演示数据"],"데모은행 111-11-111111 (주)비율핏(예시)":["Demo Bank 111-11-111111 Biyulfit Inc. (sample)","デモ銀行 111-11-111111 (株)Biyulfit(例)","演示银行 111-11-111111 (株)Biyulfit(示例)"],"데모카드":["Demo card","デモカード","演示卡"],"등록":["Submit","登録","提交"],"등록된 배송지가 없습니다.":["No saved addresses.","登録された配送先がありません。","暂无已保存的收货地址。"],"로그아웃":["Log out","ログアウト","退出登录"],"룩북":["Lookbook","ルックブック","穿搭图集"],"리뷰 등록":["Post review","レビューを登録","提交评价"],"리뷰 작성":["Write a review","レビューを書く","写评价"],"리뷰를 등록했어요.":["Your review has been posted.","レビューを登録しました。","评价已提交。"],"마음에 드는 상품을 담고 첫 구매 쿠폰이나 게임 적립금을 적용해요. 12월에는 무료배송이에요.":["Add items you like and apply your first-order coupon or game points. Shipping is free in December.","気に入った商品をカートに入れ、初回購入クーポンやゲーム積立金を適用します。12月は送料無料です。","把喜欢的商品加入购物车,使用首单优惠券或游戏积分。12月免运费。"],"마이 페이지":["My Page","マイページ","我的页面"],"마이페이지":["My Page","マイページ","我的页面"],"모델 이미지는 AI로 생성되었고 일부 상품 이미지는 일러스트(임시)입니다.":["Model images are AI-generated, and some product images are temporary illustrations.","モデル画像はAIで生成されたもので、一部の商品画像は(仮の)イラストです。","模特图片由AI生成,部分商品图片为(临时)插画。"],"모든 바지는 155 · 158 · 160cm 기장으로 나눠 판매해요. 내 키에 맞는 기장을 고르면 따로 수선하지 않아도 돼요.":["All pants come in 155 · 158 · 160cm lengths. Pick the length for your height and you won't need any alterations.","すべてのパンツは155・158・160cmの丈に分けて販売しています。身長に合う丈を選べば、お直しは不要です。","所有裤子按155·158·160cm裤长分开销售。选择适合你身高的裤长,无需另外修改。"],"목록":["List","一覧","列表"],"무릎 아래로 자연스럽게 퍼지는 실루엣으로 신발까지 예쁘게.":["A silhouette that flares naturally below the knee, pretty down to the shoes.","膝下から自然に広がるシルエットで、靴までバランスよくきれいに。","膝下自然散开的廓形,连鞋子都好看。"],"무통장 입금":["Bank transfer","振込","银行转账"],"무통장 입금은 언제까지 해야 하나요?":["By when should I send the bank transfer?","振込はいつまでにすればいいですか?","银行转账需要在什么时候之前完成?"],"문단":["Paragraph","段落","段落"],"문의 내용을 입력해 주세요. 안내 문구 아래에 내용을 적어 주세요.":["Please enter your inquiry below the notice text.","お問い合わせ内容を入力してください。案内文の下に記入してください。","请输入咨询内容,写在说明文字下方。"],"문의 창 닫기":["Close inquiry window","問い合わせ画面を閉じる","关闭咨询窗口"],"문의가 등록됐어요":["Your inquiry has been submitted","お問い合わせを登録しました","咨询已提交"],"문의합니다 * (":["Inquiry * (","お問い合わせ * (","咨询 * ("],"문의합니다 * (배송문의)":["Inquiry * (Shipping)","お問い合わせ * (配送)","咨询 * (配送咨询)"],"문의합니다 * (상품문의)":["Inquiry * (Product)","お問い合わせ * (商品)","咨询 * (商品咨询)"],"미등록":["Not registered","未登録","未登记"],"밑단까지 떨어지는":["Falls all the way to the hem","裾まですとんと落ちる","直垂到裤脚的"],"반품 0":["Return 0","返品 0","退货 0"],"받는 분":["Recipient","受取人","收件人"],"발급 번호 (숫자만)":["Issue number (digits only)","発行番号(数字のみ)","发放号码(仅数字)"],"배송":["Shipping","配送","配送"],"배송 · 교환 · 환불":["Shipping · Exchange · Refund","配送・交換・返金","配送·换货·退款"],"배송 안내":["Shipping info","配送のご案内","配送说明"],"배송 주소록 관리":["Manage address book","配送先管理","收货地址管理"],"배송 준비":["Preparing","配送準備","备货"],"배송 중":["In transit","配送中","配送中"],"배송문의":["Shipping inquiry","配送のお問い合わせ","配送咨询"],"배송완료":["Delivered","配送完了","配送完成"],"배송은 얼마나 걸리나요?":["How long does shipping take?","配送にはどのくらいかかりますか?","配送需要多久?"],"배송전 변경/취소":["Change/cancel before shipping","配送前の変更/キャンセル","发货前更改/取消"],"배송준비중":["Preparing","配送準備中","备货中"],"배송중":["In transit","配送中","配送中"],"배송지":["Address","配送先","收货地址"],"배송지 수정":["Edit address","配送先を編集","修改收货地址"],"배송지 저장":["Save address","配送先を保存","保存收货地址"],"배송지 추가":["Add address","配送先を追加","添加收货地址"],"배송지를 입력해 주세요.":["Please enter an address.","配送先を入力してください。","请输入收货地址。"],"배송지명":["Address name","配送先名","地址名称"],"배송지명, 받는 분, 주소를 입력해 주세요.":["Please enter the address name, recipient and address.","配送先名、受取人、住所を入力してください。","请输入地址名称、收件人和地址。"],"번호":["No.","番号","编号"],"베스트 상품":["Best sellers","ベスト商品","热销商品"],"본문":["Body","本文","正文"],"볼륨핏 힙업 블랙 숏팬츠":["Volume-Fit Hip-Up Black Shorts","ボリュームフィット ヒップアップ ブラックショートパンツ","蓬松修身提臀黑色短裤"],"부츠컷 데님":["Bootcut denim","ブーツカットデニム","微喇牛仔裤"],"분류":["Category","分類","分类"],"블랙 부츠컷 데님을 입고 벽에 기댄 모델":["Model leaning on a wall in black bootcut denim","ブラックのブーツカットデニムをはいて壁にもたれるモデル","身穿黑色微喇牛仔裤倚墙的模特"],"블랙 부츠컷 데님의 밑단 플레어 라인":["Flare line at the hem of the black bootcut denim","ブラックのブーツカットデニムの裾のフレアライン","黑色微喇牛仔裤的裤脚喇叭线条"],"비밀글":["Private post","非公開投稿","私密帖"],"비밀글설정":["Private post setting","非公開設定","私密设置"],"비밀글이에요. 작성할 때 정한 숫자 비밀번호를 입력해 주세요.":["This is a private post. Enter the numeric password you set when writing.","非公開の投稿です。作成時に決めた数字のパスワードを入力してください。","这是私密帖。请输入写帖时设置的数字密码。"],"비밀번호":["Password","パスワード","密码"],"비밀번호 변경":["Change password","パスワード変更","修改密码"],"비밀번호(숫자)":["Password (digits)","パスワード(数字)","密码(数字)"],"비밀번호가 맞지 않아요.":["The password is incorrect.","パスワードが一致しません。","密码不正确。"],"비밀번호는 숫자 4자리 이상 입력해 주세요.":["Enter a password of at least 4 digits.","パスワードは数字4桁以上で入力してください。","密码请输入4位以上数字。"],"비밀번호는 숫자 4자리 이상이에요. 4자리 이상 입력해 주세요.":["The password must be at least 4 digits. Please enter 4 or more.","パスワードは数字4桁以上です。4桁以上で入力してください。","密码至少为4位数字,请输入4位以上。"],"비밀번호를 변경했어요.":["Your password has been changed.","パスワードを変更しました。","密码已修改。"],"비율 바지":["Proportion pants","バランスパンツ","比例裤"],"비율핏 게임 바로가기 QR 코드":["Biyulfit game shortcut QR code","Biyulfit ゲーム直行QRコード","Biyulfit 游戏直达二维码"],"비율핏 바지를 입어 본 후기예요. 수업용 데모라 리뷰 내용은 예시입니다. 직접 후기를 남겨볼 수도 있어요.":["Reviews from people who tried Biyulfit pants. This is a class demo, so the reviews are samples. You can also write your own.","Biyulfitのパンツを履いてみた感想です。授業用デモのため、レビュー内容は例です。ご自身で感想を残すこともできます。","试穿Biyulfit裤子的评价。这是课程演示,评价内容为示例。你也可以自己留下评价。"],"비율핏 바지를 입은 코디를 모아봤어요. 사진을 누르면 상품으로 이동해요.":["A collection of outfits with Biyulfit pants. Tap a photo to go to the product.","Biyulfitのパンツを使ったコーディネートを集めました。写真をタップすると商品に移動します。","汇集了Biyulfit裤子的穿搭。点击照片即可前往商品。"],"비율핏 쇼핑몰 QR 코드":["Biyulfit shop QR code","Biyulfit ショップQRコード","Biyulfit 商城二维码"],"비율핏 홈페이지 미리보기":["Biyulfit homepage preview","Biyulfit ホームページプレビュー","Biyulfit 主页预览"],"비율핏에서 주문하는 방법을 네 단계로 알려드려요.":["How to order from Biyulfit, in four steps.","Biyulfitでの注文方法を4つのステップでご案内します。","分四步介绍在Biyulfit下单的方法。"],"비율핏을 안내하는 포메라니안 캐릭터, 포메를 소개해요.":["Meet Pomé, the Pomeranian character who guides you through Biyulfit.","Biyulfitを案内するポメラニアンのキャラクター、ポメをご紹介します。","介绍为你引路Biyulfit的博美犬角色——Pomé。"],"비율핏의 새로운 소식과 이용 안내를 알려드려요. (수업용 데모 공지입니다)":["News and usage guides from Biyulfit. (Class demo notices)","Biyulfitの新着情報とご利用案内をお知らせします。(授業用デモのお知らせです)","发布Biyulfit的最新消息和使用说明。(课程演示公告)"],"사용 가능":["Available","使用可能","可使用"],"사용 가능 적립금":["Available points","使用可能な積立金","可用积分"],"사용 안 함":["Don't use","使用しない","不使用"],"사용 완료":["Used","使用済み","已使用"],"사용한 적립금":["Points used","使用した積立金","已用积分"],"사용한 쿠폰":["Coupon used","使用したクーポン","已用优惠券"],"사이즈":["Size","サイズ","尺码"],"사이즈 가이드에서 키·체중·치수를 입력하면 사이즈와 기장(155 · 158 · 160cm)을 추천해 드려요.":["Enter your height, weight and measurements in the Size Guide and we'll recommend a size and length (155 · 158 · 160cm).","サイズガイドで身長・体重・寸法を入力すると、サイズと丈(155・158・160cm)をおすすめします。","在尺码指南中输入身高、体重、尺寸,即可推荐尺码和裤长(155·158·160cm)。"],"사이즈, 기장, 배송, 교환·반품 등 궁금한 점을 남겨 주세요. 비밀글은 작성할 때 정한 비밀번호로 확인할 수 있어요.":["Leave any questions about size, length, shipping, exchanges or returns. Private posts can be viewed with the password you set.","サイズ、丈、配送、交換・返品など気になることをお書きください。非公開投稿は作成時に決めたパスワードで確認できます。","关于尺码、裤长、配送、换货·退货等问题请在此留言。私密帖可用写帖时设置的密码查看。"],"사이즈는 어떻게 고르나요?":["How do I choose my size?","サイズはどう選べばいいですか?","如何选择尺码?"],"삭제":["Delete","削除","删除"],"상태":["Status","状態","状态"],"상품":["Product","商品","商品"],"상품 수령 후 7일 이내에 교환·환불을 신청할 수 있어요. 착용했거나 세탁한 상품은 어려워요.":["Exchanges/refunds can be requested within 7 days of receipt. Worn or washed items are not accepted.","商品受け取り後7日以内に交換・返金を申請できます。着用または洗濯した商品は対応できません。","收货后7天内可申请换货·退款。已穿着或洗涤的商品无法受理。"],"상품 수령 후 7일 이내에 신청할 수 있어요. 착용했거나 세탁한 상품은 어려워요.":["Requests can be made within 7 days of receipt. Worn or washed items are not accepted.","商品受け取り後7日以内に申請できます。着用または洗濯した商品は対応できません。","收货后7天内可申请。已穿着或洗涤的商品无法受理。"],"상품 이미지":["Product image","商品画像","商品图片"],"상품문의":["Product inquiry","商品のお問い合わせ","商品咨询"],"새 비밀번호":["New password","新しいパスワード","新密码"],"새 비밀번호 확인":["Confirm new password","新しいパスワード(確認)","确认新密码"],"새 비밀번호가 서로 달라요.":["The new passwords don't match.","新しいパスワードが一致しません。","两次输入的新密码不一致。"],"새 비밀번호는 4자 이상 입력해 주세요.":["The new password must be at least 4 characters.","新しいパスワードは4文字以上で入力してください。","新密码请输入4位以上。"],"샘플카드":["Sample card","サンプルカード","示例卡"],"소득공제용 현금영수증 발급 정보":["Cash receipt information for tax deduction","所得控除用現金領収書の発行情報","所得扣除用现金收据发放信息"],"송금 링크는 판매자 설정(토스 아이디·카카오페이 링크)을 입력하면 활성화돼요. 지금은 계좌번호 복사로 송금해 주세요.":["Transfer links are enabled once the seller's settings are entered. For now, please transfer using the copied account number.","送金リンクは販売者の設定を入力すると有効になります。今は口座番号をコピーして送金してください。","输入卖家设置后即可启用转账链接。现在请复制账号进行转账。"],"송금 메모에 입금자명과 주문번호를 적어 주세요. 입금 확인은 판매자가 직접 하며, 확인되면 상태가 바뀌어요.":["Write the depositor name and order number in the transfer memo. The seller confirms deposits manually, and the status changes once confirmed.","送金メモに入金者名と注文番号を書いてください。入金確認は販売者が直接行い、確認されると状態が変わります。","请在转账备注中写明汇款人姓名和订单号。汇款由卖家人工确认,确认后状态会更新。"],"송금 앱으로 바로가기 (모바일)":["Open transfer app (mobile)","送金アプリへ(モバイル)","直达转账应用(手机)"],"쇼핑하러 가기":["Go shopping","ショッピングへ","去购物"],"숏팬츠":["Shorts","ショートパンツ","短裤"],"수량 늘리기":["Increase quantity","数量を増やす","增加数量"],"수량 줄이기":["Decrease quantity","数量を減らす","减少数量"],"수업용 데모 사이트의 이용 및 개인정보 안내예요.":["Usage and privacy notice for this class demo site.","授業用デモサイトの利用および個人情報のご案内です。","课程演示网站的使用及个人信息说明。"],"수업용 모의 결제예요. 실제 결제·청구는 되지 않았어요.":["This is a mock payment for class. No real payment or charge was made.","授業用の模擬決済です。実際の決済・請求は行われていません。","这是课程用模拟支付,未进行实际支付或扣款。"],"수정":["Edit","編集","修改"],"수정 저장":["Save changes","編集を保存","保存修改"],"수정 취소":["Cancel edit","編集をキャンセル","取消修改"],"수정했어요.":["Updated.","編集しました。","已修改。"],"신상품":["New arrivals","新商品","新品"],"신청안함":["Not requested","申請しない","不申请"],"아래 계좌로 입금해 주세요":["Please deposit to the account below","下の口座にご入金ください","请汇款至下方账户"],"아직 주문이 없어요.":["No orders yet.","まだ注文がありません。","还没有订单。"],"안녕하세요, 비율핏입니다. 160cm이시라면 S 사이즈 숏 기장을 추천드려요. 부츠를 신으면 밑단이 신발 윗부분에 자연스럽게 닿아요. 감사합니다.":["Hello, this is Biyulfit. At 160cm, we recommend size S in the short length. With boots, the hem will rest naturally on top of the shoe. Thank you.","こんにちは、Biyulfitです。160cmでしたらSサイズのショート丈をおすすめします。ブーツを履くと、裾が靴の上に自然に触れます。ありがとうございます。","您好,这里是Biyulfit。如果您身高160cm,推荐S码短款。穿靴子时裤脚会自然落在鞋面上。谢谢。"],"안녕하세요, 비율핏입니다. 결제 확인 후 2~3일 이내에 출고되고, 출고되면 문자로 안내해 드려요. 감사합니다.":["Hello, this is Biyulfit. Orders ship within 2–3 days after payment is confirmed, and we'll notify you by text when shipped. Thank you.","こんにちは、Biyulfitです。決済確認後2~3日以内に出荷され、出荷されましたらメールでご案内いたします。ありがとうございます。","您好,这里是Biyulfit。确认付款后2~3天内发货,发货后将短信通知您。谢谢。"],"약관":["Terms","規約","条款"],"어떤 결제수단이 있나요?":["What payment methods are available?","どんな決済手段がありますか?","有哪些支付方式?"],"에스크로(구매안전)서비스를 적용합니다.":["Escrow (purchase protection) service applies.","エスクロー(購入安全)サービスを適用しています。","适用担保交易(购物安全)服务。"],"연락처":["Phone","連絡先","联系方式"],"연락처를 숫자 10자리 이상으로 입력해 주세요.":["Enter a phone number of at least 10 digits.","連絡先は数字10桁以上で入力してください。","请输入10位以上数字的联系方式。"],"예: 01012345678":["e.g. 01012345678","例:01012345678","例:01012345678"],"예: 집, 학교":["e.g. Home, School","例:自宅、学校","例:家、学校"],"예시 계좌입니다. 실제 입금은 불가능해요. (학습용 데모)":["This is a sample account. Real deposits are not possible. (Learning demo)","例のアカウントです。実際の入金はできません。(学習用デモ)","这是示例账户,无法实际汇款。(学习用演示)"],"예시(데모)":["Sample (demo)","例(デモ)","示例(演示)"],"예시은행":["Sample Bank","例示銀行","示例银行"],"예시은행 000-00-000000 (주)비율핏(예시)":["Sample Bank 000-00-000000 Biyulfit Inc. (sample)","例示銀行 000-00-000000 (株)Biyulfit(例)","示例银行 000-00-000000 (株)Biyulfit(示例)"],"예시카드":["Sample card","例示カード","示例卡"],"오른쪽 정렬":["Align right","右揃え","右对齐"],"왼쪽 정렬":["Align left","左揃え","左对齐"],"용 ×":["for ×","用 ×","适用 ×"],"운영 모델 닫기":["Close operating model","運営モデルを閉じる","关闭运营模式"],"운영 모델 보기 (과제 설명용)":["View operating model (for the assignment)","運営モデルを見る(課題説明用)","查看运营模式(作业说明用)"],"을 선택해 주세요.":[" — please select.","を選択してください。","请选择。"],"이 사이트는 호텔관광 디지털 창업실무 수업의 가상 쇼핑몰이에요. 실제 판매·결제·배송이 이루어지지 않으며 상품, 가격, 할인, 계좌 정보는 모두 예시입니다.":["This site is a virtual shop for the Hotel & Tourism Digital Startup Practice class. No real sales, payments or shipping take place, and all products, prices, discounts and account details are samples.","このサイトはホテル観光デジタル創業実務の授業用バーチャルショップです。実際の販売・決済・配送は行われず、商品・価格・割引・口座情報はすべて例です。","本网站是酒店旅游数字创业实务课程的虚拟商城。不会进行实际销售、支付、配送,商品、价格、折扣、账户信息均为示例。"],"이 페이지는 학교 과제용 데모예요. 실제 판매·결제는 이루어지지 않으며 상품·가격·계좌 정보는 모두 예시입니다.":["This page is a demo for a school assignment. No real sales or payments take place, and all products, prices and account details are samples.","このページは学校の課題用デモです。実際の販売・決済は行われず、商品・価格・口座情報はすべて例です。","本页面是学校作业用演示。不会进行实际销售和支付,商品、价格、账户信息均为示例。"],"이름":["Name","名前","姓名"],"이름을 입력해 주세요.":["Please enter your name.","名前を入力してください。","请输入姓名。"],"이메일":["Email","メール","邮箱"],"이미 다운로드한 쿠폰입니다.":["You've already downloaded this coupon.","すでにダウンロード済みのクーポンです。","该优惠券已下载。"],"이미 사용한 쿠폰입니다. 첫 구매 쿠폰은 한 번만 사용할 수 있어요.":["This coupon has already been used. The first-order coupon can be used only once.","すでに使用したクーポンです。初回購入クーポンは1回のみ使用できます。","该优惠券已使用。首单优惠券仅可使用一次。"],"이미지 · 저작권":["Images · Copyright","画像・著作権","图片·版权"],"이벤트":["Events","イベント","活动"],"이용 동의":["Consent","利用同意","使用同意"],"이용안내":["Shopping guide","ご利用案内","使用指南"],"이용약관":["Terms of use","利用規約","使用条款"],"이용약관 · 개인정보":["Terms · Privacy","利用規約・個人情報","使用条款·个人信息"],"이전 슬라이드":["Previous slide","前のスライド","上一张"],"인생핏 하이웨스트 블랙 부츠컷 데님":["Life-Fit High-Waist Black Bootcut Denim","人生フィット ハイウエスト ブラック ブーツカットデニム","人生合身高腰黑色微喇牛仔裤"],"일반 바지":["Regular pants","一般のパンツ","普通裤子"],"일반 바지 vs 비율 바지":["Regular pants vs proportion pants","一般のパンツ vs バランスパンツ","普通裤子 vs 比例裤"],"일시불":["Lump sum","一括払い","一次性付清"],"입금":["Deposit","入金","汇款"],"입금 계좌":["Deposit account","入金口座","汇款账户"],"입금 금액":["Deposit amount","入金金額","汇款金额"],"입금 기한":["Deposit deadline","入金期限","汇款期限"],"입금 대기":["Awaiting deposit","入金待ち","等待汇款"],"입금 안내":["Deposit info","入金のご案内","汇款说明"],"입금 확인":["Deposit confirmed","入金確認","汇款确认"],"입금 확인 후 배송이 시작돼요. 입금 기한 내에 입금해 주세요 (예시).":["Shipping starts after the deposit is confirmed. Please deposit before the deadline (sample).","入金確認後に配送が始まります。入金期限内にご入金ください(例)。","确认汇款后开始配送。请在汇款期限内汇款(示例)。"],"입금문의":["Deposit inquiry","入金のお問い合わせ","汇款咨询"],"입금은행":["Deposit bank","入金銀行","汇款银行"],"입금자명":["Depositor name","入金者名","汇款人姓名"],"입금자명을 입력해 주세요.":["Please enter the depositor name.","入金者名を入力してください。","请输入汇款人姓名。"],"입금전":["Awaiting deposit","入金前","汇款前"],"자주 묻는 질문":["FAQ","よくある質問","常见问题"],"작성일":["Date","作成日","发布日期"],"작성자":["Author","作成者","作者"],"작성자를 입력해 주세요.":["Please enter the author.","作成者を入力してください。","请输入作者。"],"장바구니":["Cart","カート","购物车"],"장바구니 · 쿠폰":["Cart · Coupon","カート・クーポン","购物车·优惠券"],"장바구니가 비어 있어요.":["Your cart is empty.","カートは空です。","购物车是空的。"],"장바구니로":["To cart","カートへ","去购物车"],"장바구니에서 자동 적용 · 계정당 1회":["Applied automatically in cart · once per account","カートで自動適用・アカウントにつき1回","购物车中自动使用·每个账户限1次"],"저작권":["Copyright","著作権","版权"],"저장":["Save","保存","保存"],"저장했어요.":["Saved.","保存しました。","已保存。"],"적립금":["Points","積立金","积分"],"적립금 내역":["Points history","積立金履歴","积分记录"],"적립금 내역이 없습니다. 30초 게임으로 적립금을 받아보세요.":["No points history. Earn points with the 30-second game.","積立金の履歴がありません。30秒ゲームで積立金をもらいましょう。","暂无积分记录。玩30秒游戏赚积分吧。"],"적립금은 어떻게 쓰나요?":["How do I use points?","積立金はどう使いますか?","积分如何使用?"],"제목":["Title","タイトル","标题"],"제목 말머리":["Title tag","タイトルの見出し","标题前缀"],"제목과 내용을 입력해 주세요.":["Please enter a title and content.","タイトルと内容を入力してください。","请输入标题和内容。"],"주문 관리":["Order management","注文管理","订单管理"],"주문 내역이 없습니다.":["No order history.","注文履歴がありません。","暂无订单记录。"],"주문 후 24시간 안에 입금해 주세요. 입금 확인 후 배송이 시작돼요.":["Please deposit within 24 hours of ordering. Shipping starts after the deposit is confirmed.","ご注文後24時間以内にご入金ください。入金確認後に配送が始まります。","请在下单后24小时内汇款。确认汇款后开始配送。"],"주문 후 24시간 안에 입금해 주세요. 입금 확인은 판매자가 직접 합니다.":["Please deposit within 24 hours of ordering. The seller confirms the deposit manually.","ご注文後24時間以内にご入金ください。入金確認は販売者が直接行います。","请在下单后24小时内汇款。汇款由卖家人工确认。"],"주문 후 발급되는 가상계좌로 입금하면 결제가 완료돼요 (예시).":["Payment completes once you deposit to the virtual account issued after ordering (sample).","注文後に発行される仮想口座に入金すると決済が完了します(例)。","向下单后发放的虚拟账户汇款即完成支付(示例)。"],"주문내역 조회":["Order history","注文履歴照会","订单记录查询"],"주문번호":["Order no.","注文番号","订单号"],"주문서":["Order form","注文書","订单"],"주문서에서 배송 정보를 입력하고 결제수단을 골라요. 무통장 입금과 가상계좌는 입금 안내가 이어져요.":["Enter shipping details on the order form and choose a payment method. Bank transfer and virtual account show deposit instructions next.","注文書で配送情報を入力し、決済手段を選びます。振込と仮想口座は入金案内に進みます。","在订单页填写配送信息并选择支付方式。银行转账和虚拟账户会接着显示汇款说明。"],"주문자명":["Orderer name","注文者名","订购人姓名"],"주문자명을 입력해 주세요.":["Please enter the orderer's name.","注文者名を入力してください。","请输入订购人姓名。"],"주문하고 송금 안내 보기":["Order and view transfer instructions","注文して送金案内を見る","下单并查看转账说明"],"주문하면 며칠 뒤에 출고되나요?":["How soon after ordering does it ship?","注文後、何日で出荷されますか?","下单后几天发货?"],"주소":["Address","住所","地址"],"주요 메뉴":["Main menu","メインメニュー","主菜单"],"진행 상태":["Progress","進行状況","进度"],"첨부파일1":["Attachment 1","添付ファイル1","附件1"],"첨부파일2":["Attachment 2","添付ファイル2","附件2"],"첫 구매 3,000원 쿠폰":["₩3,000 first-order coupon","初回購入3,000ウォンクーポン","首单3,000韩元优惠券"],"첫 구매 3,000원 쿠폰은 계정당 한 번만 사용할 수 있어요. 한 번 다운로드하면 다시 받을 수 없어요.":["The ₩3,000 first-order coupon can be used once per account. Once downloaded, it can't be downloaded again.","初回購入3,000ウォンクーポンはアカウントにつき1回のみ使用できます。一度ダウンロードすると再取得はできません。","首单3,000韩元优惠券每个账户仅可使用一次。下载后无法再次领取。"],"첫 구매 쿠폰":["First-order coupon","初回購入クーポン","首单优惠券"],"첫 구매 쿠폰 -":["First-order coupon -","初回購入クーポン -","首单优惠券 -"],"총적립금":["Total points","総積立金","总积分"],"총주문":["Total orders","総注文","总订单"],"최근 본 상품":["Recently viewed","最近見た商品","最近浏览"],"최근 본 상품이 없습니다.":["No recently viewed items.","最近見た商品はありません。","暂无最近浏览的商品。"],"최소 금액 없이 무료배송":["Free shipping, no minimum","最低金額なしで送料無料","无最低金额,免运费"],"출금":["Withdrawal","出金","出账"],"출금은행":["Withdrawal bank","出金銀行","出账银行"],"취소":["Cancel","キャンセル","取消"],"취소 0":["Cancel 0","キャンセル 0","取消 0"],"취소/교환/반품 내역조회":["Cancel/Exchange/Return history","キャンセル/交換/返品履歴照会","取消/换货/退货记录查询"],"카드 결제":["Card payment","カード決済","银行卡支付"],"카드사":["Card company","カード会社","发卡行"],"카드사를 선택해 주세요.":["Please select a card company.","カード会社を選択してください。","请选择发卡行。"],"카카오페이로 송금하기":["Send via KakaoPay","KakaoPayで送金","用KakaoPay转账"],"쿠폰":["Coupon","クーポン","优惠券"],"쿠폰 내역":["Coupon history","クーポン履歴","优惠券记录"],"쿠폰 다운로드":["Download coupon","クーポンをダウンロード","下载优惠券"],"쿠폰 받기":["Get coupon","クーポンをもらう","领取优惠券"],"쿠폰은 여러 번 쓸 수 있나요?":["Can I use the coupon more than once?","クーポンは何度も使えますか?","优惠券可以多次使用吗?"],"퀵계좌이체":["Quick bank transfer","クイック口座振替","快捷转账"],"퀵계좌이체, 무통장 입금, 간편결제, 카드 결제, 가상계좌를 고를 수 있어요. (수업용 모의 결제라 실제 청구는 되지 않아요.)":["Choose from quick transfer, bank transfer, simple pay, card payment or virtual account. (Mock payment for class; nothing is actually charged.)","クイック口座振替、振込、かんたん決済、カード決済、仮想口座から選べます。(授業用の模擬決済のため、実際の請求はありません。)","可选择快捷转账、银行转账、便捷支付、银行卡支付、虚拟账户。(课程用模拟支付,不会实际扣款。)"],"키 155cm 전후면 155용, 158cm 전후면 158용, 160cm 전후면 160용을 추천해요. 사이즈 가이드에서 키·체중·치수를 입력하면 자동으로 추천해 드려요.":["We recommend 155 for around 155cm, 158 for around 158cm and 160 for around 160cm. Enter your height, weight and measurements in the Size Guide for an automatic recommendation.","身長155cm前後なら155用、158cm前後なら158用、160cm前後なら160用をおすすめします。サイズガイドで身長・体重・寸法を入力すると自動でおすすめします。","身高约155cm推荐155,约158cm推荐158,约160cm推荐160。在尺码指南输入身高、体重、尺寸即可自动推荐。"],"토스로 송금하기":["Send via Toss","Tossで送金","用Toss转账"],"트레이닝 팬츠":["Training pants","トレーニングパンツ","运动裤"],"팔짱을 끼고 서 있는 모델의 상반신과 허리선":["Upper body and waistline of a model standing with arms crossed","腕を組んで立つモデルの上半身とウエストライン","抱臂站立的模特上半身与腰线"],"팝업 닫기":["Close popup","ポップアップを閉じる","关闭弹窗"],"포메 소개":["Meet Pomé","ポメ紹介","Pomé介绍"],"포메가 하는 일":["What Pomé does","ポメの仕事","Pomé的工作"],"포메는 누구예요?":["Who is Pomé?","ポメって誰?","Pomé是谁?"],"포메와 함께 놀기":["Play with Pomé","ポメと遊ぼう","和Pomé一起玩"],"폭닥 아이보리 와이드 트레이닝 팬츠":["Fluffy Ivory Wide Training Pants","ふわふわアイボリー ワイドトレーニングパンツ","软绵象牙白阔腿运动裤"],"표준 사이즈를 줄여 입는 대신, 처음부터 키에 맞춘 기장으로 만들어요.":["Instead of shortening standard sizes, we make them in lengths tailored to your height from the start.","標準サイズを直して履く代わりに、最初から身長に合わせた丈で作ります。","不必再修改标准尺码,从一开始就按身高定制裤长。"],"플레어 라인":["flare line","フレアライン","喇叭线条"],"하이웨이스트에 밑단이 살짝 퍼지는 라인으로 비율을 잡아줘요.":["A high waist with a slightly flared hem sets the proportions.","ハイウエストで裾が少し広がるラインがバランスを整えます。","高腰加微微散开的裤脚,调整身材比例。"],"학습용 데모예요. 실제 번호 대신 가짜 번호를 입력하세요. 입금 확인 후 발급돼요.":["This is a learning demo. Enter a fake number instead of a real one. It is issued after the deposit is confirmed.","学習用デモです。実際の番号の代わりに仮の番号を入力してください。入金確認後に発行されます。","这是学习用演示。请输入假号码,而非真实号码。确认汇款后发放。"],"학습용 데모입니다. 실제 이름·주소·전화번호는 입력하지 마세요. 입력한 내용은 주문 전송 설정이 켜진 경우에만 판매자에게 전달돼요.":["This is a learning demo. Do not enter a real name, address or phone number. Entered details reach the seller only if order sending is turned on.","学習用デモです。実際の名前・住所・電話番号は入力しないでください。入力内容は注文送信設定がオンの場合のみ販売者に伝わります。","这是学习用演示。请勿输入真实姓名、地址、电话。仅在开启订单发送设置时,输入内容才会传给卖家。"],"할부":["Installment","分割払い","分期"],"허리선부터":["From the waistline","ウエストラインから","从腰线开始"],"현금영수증":["Cash receipt","現金領収書","现金收据"],"현금영수증 발급 번호를 숫자 10자리 이상으로 입력해 주세요.":["Enter a cash receipt number of at least 10 digits.","現金領収書の発行番号は数字10桁以上で入力してください。","请输入10位以上数字的现金收据号码。"],"현금영수증 신청":["Request cash receipt","現金領収書を申請","申请现金收据"],"현금영수증 카드번호":["Cash receipt card number","現金領収書カード番号","现金收据卡号"],"현재":["Current","現在","当前"],"현재 비밀번호":["Current password","現在のパスワード","当前密码"],"현재 비밀번호가 맞지 않아요.":["The current password is incorrect.","現在のパスワードが一致しません。","当前密码不正确。"],"혜택 안내":["Benefits","特典のご案内","优惠说明"],"확인":["Confirm","確認","确认"],"회원":["Member","会員","会员"],"회원 정보 수정":["Edit member info","会員情報の変更","修改会员信息"],"회원가입 · 로그인":["Sign up · Log in","会員登録・ログイン","注册·登录"],"회원가입 정보는 이 기기의 브라우저에만 저장되고 다른 기기에서는 사용할 수 없어요. 비밀번호는 변환해서 저장돼요.":["Sign-up details are saved only in this device's browser and can't be used on other devices. Passwords are stored in converted form.","会員登録情報はこの端末のブラウザにのみ保存され、他の端末では使えません。パスワードは変換して保存されます。","注册信息仅保存在此设备的浏览器中,无法在其他设备使用。密码将转换后保存。"],"회원가입 후 첫 구매 쿠폰을 한 번 다운로드할 수 있어요. 장바구니에서 자동으로 적용되고, 한 번 사용하면 다시 받을 수 없어요.":["After signing up, you can download the first-order coupon once. It applies automatically in your cart and can't be re-issued after use.","会員登録後、初回購入クーポンを1回ダウンロードできます。カートで自動的に適用され、一度使うと再取得できません。","注册后可下载一次首单优惠券。在购物车中自动使用,使用后无法再次领取。"],"회원등급":["Member grade","会員等級","会员等级"],"회원등급 · Yellow에서 시작해요":["Member grade · starts at Yellow","会員等級 · Yellowからスタート","会员等级 · 从Yellow开始"],"휴대폰 번호":["Mobile number","携帯電話番号","手机号码"]};
+  var IDX = { en: 0, ja: 1, zh: 2 };
+  var KEYS = Object.keys(TR).filter(function (k) { return k.length >= 2; }).sort(function (a, b) { return b.length - a.length; });
+  var HAN = /[가-힣]/;
+  var UNIT = {
+    en: [[/(\d[\d,]*)원/g, '₩$1'], [/(\d+)개월/g, '$1 months'], [/(\d+)장/g, '$1'], [/(\d+)건/g, '$1'], [/(\d+)회/g, '$1x'], [/(\d+)개/g, '$1'], [/(\d+)점/g, '$1 pts'], [/(\d+)자리/g, '$1 digits']],
+    ja: [[/(\d[\d,]*)원/g, '₩$1'], [/(\d+)개월/g, '$1か月'], [/(\d+)장/g, '$1枚'], [/(\d+)건/g, '$1件'], [/(\d+)회/g, '$1回'], [/(\d+)개/g, '$1個'], [/(\d+)점/g, '$1点'], [/(\d+)자리/g, '$1桁']],
+    zh: [[/(\d[\d,]*)원/g, '₩$1'], [/(\d+)개월/g, '$1个月'], [/(\d+)장/g, '$1张'], [/(\d+)건/g, '$1件'], [/(\d+)회/g, '$1次'], [/(\d+)개/g, '$1个'], [/(\d+)점/g, '$1分'], [/(\d+)자리/g, '$1位']]
+  };
+  var cache = { en: {}, ja: {}, zh: {} };
+  function tr(str, lang) {
+    var c = cache[lang]; if (Object.prototype.hasOwnProperty.call(c, str)) return c[str];
+    var i = IDX[lang], t = str, m = str.trim();
+    if (TR[m]) { t = str.replace(m, TR[m][i]); }
+    else {
+      for (var k = 0; k < KEYS.length; k++) { var key = KEYS[k]; if (t.indexOf(key) >= 0) t = t.split(key).join(TR[key][i]); }
+      var u = UNIT[lang]; for (var j = 0; j < u.length; j++) t = t.replace(u[j][0], u[j][1]);
+    }
+    c[str] = t; return t;
+  }
+  var tracked = [], lastLang = 'ko';
+  var ATTRS = ['placeholder', 'aria-label', 'alt', 'title'];
+  function pass() {
+    var lang = window.__biyLang || 'ko';
+    if (!document.body) return;
+    if (lang !== lastLang) {
+      for (var q = 0; q < tracked.length; q++) {
+        var t0 = tracked[q];
+        if (t0.a) { if (t0.el.getAttribute(t0.a) === t0.tr) t0.el.setAttribute(t0.a, t0.orig); }
+        else if (t0.node.nodeValue === t0.tr) t0.node.nodeValue = t0.orig;
+      }
+      tracked = []; lastLang = lang;
+    }
+    if (lang === 'ko') {
+      for (var n = 0; n < tracked.length; n++) {
+        var r = tracked[n];
+        if (r.a) { if (r.el.getAttribute(r.a) === r.tr) r.el.setAttribute(r.a, r.orig); }
+        else if (r.node.nodeValue === r.tr) r.node.nodeValue = r.orig;
+      }
+      tracked = []; return;
+    }
+    if (!IDX.hasOwnProperty(lang)) return;
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), node;
+    while ((node = w.nextNode())) {
+      var p = node.parentNode; if (!p || /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.nodeName)) continue;
+      var v = node.nodeValue; if (!HAN.test(v)) continue;
+      var nv = tr(v, lang); if (nv !== v) { tracked.push({ node: node, orig: v, tr: nv }); node.nodeValue = nv; }
+    }
+    var els = document.body.querySelectorAll('[placeholder],[aria-label],[alt],[title]');
+    for (var e = 0; e < els.length; e++) for (var a = 0; a < ATTRS.length; a++) {
+      var av = els[e].getAttribute(ATTRS[a]); if (av && HAN.test(av)) { var na = tr(av, lang); if (na !== av) { tracked.push({ el: els[e], a: ATTRS[a], orig: av, tr: na }); els[e].setAttribute(ATTRS[a], na); } }
+    }
+    if (tracked.length > 4000) tracked = tracked.filter(function (r) { return (r.a ? r.el : r.node).isConnected; });
+  }
+  var timer = 0;
+  window.__biyTr = function () { if (timer) return; timer = setTimeout(function () { timer = 0; try { pass(); } catch (e) {} }, 30); };
+})();
+</script>
+
 </body>
 </html>
